@@ -1,0 +1,27 @@
+.agents/skills/recipe-image-publisher/scripts/status-table.js
+  s_b9ffa029c389aa::t_d9d43adb687505 7-19,31-32,73,78-79,84,86-94,98-99,108,112,120,122,126-127,129-136,143-149,151-158,161-162,165-192,195-203,205-207,210-216,218-228,234-238
+.agents/skills/recipe-image-generator/SKILL.md
+  s_b9ffa029c389aa::t_1d4d7e6f48608f 1-142
+.agents/skills/recipe-image-publisher/evals/evals.json
+  s_b9ffa029c389aa::t_1d4d7e6f48608f 6-7,14-15
+.agents/skills/recipe-image-publisher/SKILL.md
+  s_b9ffa029c389aa::t_1d4d7e6f48608f 3,8,10,12,14,22,24,26-28,30,32-34,36,39-42,45,52,54,56,58,60-62,64,66,68,74,76,78,81,84-86,90,93,102,106,108-110
+.agents/skills/recipe-image-generator/evals/evals.json
+  s_b9ffa029c389aa::t_1d4d7e6f48608f 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "e86d230d3db57c02b7df86366a2bbe24b25a983f",
+  "prompts": {},
+  "sessions": {
+    "s_b9ffa029c389aa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f048d-cccf-7300-97f3-e87471c9dff3",
+        "model": "gpt-5.5"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    }
+  }
+}
