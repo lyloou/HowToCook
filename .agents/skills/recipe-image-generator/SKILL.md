@@ -1,6 +1,6 @@
 ---
 name: recipe-image-generator
-description: Use this skill in the HowToCook repo whenever the user wants to generate one menu-style recipe image from recipe-image-publish-status.md, update generation status, or create {目录名}_prompt.md and {目录名}_recipe.jpg for a recipe. By default, select the first recipe whose 生成状态 is 空; also support random selection or a user-specified recipe name/path. Trigger for Chinese requests like 依序生成一个菜谱图, 生成下一个菜单式菜谱图, 随机生成一个未生成菜谱图, 指定菜谱生成图片, or 更新生成状态.
+description: Use this skill in the HowToCook repo whenever the user wants to generate one menu-style recipe image from recipe-image-publish-status.md, update generation status, or create {目录名}_prompt.md and {目录名}_recipe.png for a recipe. By default, select the first recipe whose 生成状态 is 空; also support random selection or a user-specified recipe name/path. Trigger for Chinese requests like 依序生成一个菜谱图, 生成下一个菜单式菜谱图, 随机生成一个未生成菜谱图, 指定菜谱生成图片, or 更新生成状态.
 ---
 
 # Recipe Image Generator
@@ -62,14 +62,14 @@ Save the prompt and generated image beside the recipe Markdown:
 
 ```text
 {目录路径}/{目录名}_prompt.md
-{目录路径}/{目录名}_recipe.jpg
+{目录路径}/{目录名}_recipe.png
 ```
 
 For example:
 
 ```text
 dishes/vegetable_dish/白灼菜心/白灼菜心_prompt.md
-dishes/vegetable_dish/白灼菜心/白灼菜心_recipe.jpg
+dishes/vegetable_dish/白灼菜心/白灼菜心_recipe.png
 ```
 
 ## Prompt Requirements
@@ -98,10 +98,10 @@ Keep the prompt reusable and factual. Include the recipe facts used from the Mar
 Follow `gpt-image-2` mode detection:
 
 - Mode A: use the gpt-image-2 generation script.
-- Mode B: use the host-native image generation tool, then copy or convert that exact generated image to `image_path`.
+- Mode B: use the host-native image generation tool, then copy that exact generated image to `image_path` when possible. Keep the original generated format, which is usually PNG.
 - Mode C: save the prompt and stop; update generation as failed because no image tool was available.
 
-For Mode B, the host-generated image is the source of truth. Do not make a second generation call just to get a different local file.
+For Mode B, the host-generated image is the source of truth. Do not make a second generation call just to get a different local file. Prefer `{目录名}_recipe.png`; only convert to JPEG as a fallback if a downstream tool rejects PNG.
 
 ## Update Generation Status
 
@@ -136,7 +136,7 @@ Do not change publish columns during generation.
 After a generation run, verify:
 
 - `prompt_path` exists.
-- `image_path` exists and is a JPEG when generation succeeded.
+- `image_path` exists and is a PNG or JPEG image when generation succeeded.
 - `recipe-image-publish-status.md` has exactly one updated generation row.
 - Publish columns for that row were not changed.
 - `npx markdownlint recipe-image-publish-status.md` passes.

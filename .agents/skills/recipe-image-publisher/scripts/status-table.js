@@ -128,7 +128,7 @@ function buildSelection(row) {
     dir,
     generation_status: cell(row, '生成状态'),
     generation_description: cell(row, '生成状态描述'),
-    image_path: cell(row, '生成图路径') || path.join(assetDir, `${dirName}_recipe.jpg`).split(path.sep).join('/'),
+    image_path: cell(row, '生成图路径') || path.join(assetDir, `${dirName}_recipe.png`).split(path.sep).join('/'),
     generated_at: cell(row, '生成时间'),
     publish_status: cell(row, '发布状态'),
     publish_description: cell(row, '发布状态描述'),

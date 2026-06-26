@@ -51,7 +51,7 @@ The command returns JSON with:
 - `image_path`
 - generation and publishing status fields
 
-Before publishing, verify `image_path` exists and is the image you intend to post.
+Before publishing, verify `image_path` exists and is the image you intend to post. PNG and JPEG are both acceptable; pass the actual file path recorded in `生成图路径`.
 
 ## Build Xiaohongshu Content
 
@@ -105,7 +105,7 @@ Do not change generation columns during publishing.
 
 After a publishing run, verify:
 
-- `image_path` exists.
+- `image_path` exists and is a PNG or JPEG image.
 - `recipe-image-publish-status.md` has exactly one updated publish row.
 - Generation columns for that row were not changed.
 - `npx markdownlint recipe-image-publish-status.md` passes.
