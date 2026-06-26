@@ -1,0 +1,21 @@
+dishes/aquatic/白灼虾/白灼虾_prompt.md
+  s_b9ffa029c389aa::t_f510a5e1601dfb 1-44
+recipe-image-publish-status.md
+  s_b9ffa029c389aa::t_9f238bf1af7042 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "b634037c3cec66ab6a29fa26b497184469952df8",
+  "prompts": {},
+  "sessions": {
+    "s_b9ffa029c389aa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f048d-cccf-7300-97f3-e87471c9dff3",
+        "model": "gpt-5.5"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    }
+  }
+}
