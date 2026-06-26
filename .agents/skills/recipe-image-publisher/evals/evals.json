@@ -1,0 +1,22 @@
+{
+  "skill_name": "recipe-image-publisher",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "从 recipe-image-publish-status.md 随机挑选一个空状态菜谱，生成菜单式菜谱图并发布到小红书，最后回写状态。",
+      "expected_output": "选中一条空状态菜谱，保存 {目录名}_prompt.md 和 {目录名}_recipe.jpg，发布小红书并把状态表更新为发布成功或失败。",
+      "files": [
+        "recipe-image-publish-status.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "只帮我检查菜谱图发布状态表，随机选一个还没发布的菜谱并告诉我 prompt 和图片应该保存到哪里。",
+      "expected_output": "返回一个空状态菜谱，以及 recipe_md、asset_dir、prompt_path、image_path，不做真实发布。",
+      "files": [
+        "recipe-image-publish-status.md"
+      ]
+    }
+  ]
+}
+
