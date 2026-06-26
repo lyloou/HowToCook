@@ -1,0 +1,24 @@
+recipe-image-publish-status.md
+  s_89092a9a31cb9d::t_fedefe3f3c6f61 353
+.agents/skills/recipe-image-publisher/SKILL.md
+  s_89092a9a31cb9d::t_5a0ebfca82a414 18-23,111
+  s_89092a9a31cb9d::t_a14a821cbb4243 112
+dishes/vegetable_dish/清蒸南瓜/清蒸南瓜_prompt.md
+  s_89092a9a31cb9d::t_62a945add350e8 1-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "4408d45bb0565379a3a5c160ef33f0c2721f6e09",
+  "prompts": {},
+  "sessions": {
+    "s_89092a9a31cb9d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f041a-70a1-7341-87ea-6be950025443",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    }
+  }
+}
