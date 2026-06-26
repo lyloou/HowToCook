@@ -350,7 +350,7 @@
 | 素菜 | 乾隆白菜 | dishes/vegetable_dish/乾隆白菜 | 空 |  |  |  |  |
 | 素菜 | 芹菜拌茶树菇 | dishes/vegetable_dish/芹菜拌茶树菇 | 空 |  |  |  |  |
 | 素菜 | 清炒花菜 | dishes/vegetable_dish | 空 |  |  |  |  |
-| 素菜 | 清蒸南瓜 | dishes/vegetable_dish | 空 |  |  |  |  |
+| 素菜 | 清蒸南瓜 | dishes/vegetable_dish | 发布成功 | 已使用宿主生成的同一张菜谱图重新发布到小红书 | dishes/vegetable_dish/清蒸南瓜/清蒸南瓜_recipe.jpg | {"id":"6a3e8035000000001c02782d","score":10,"replaced_note_id":"6a3e7e91000000000f0059e3","delete_old_note":"failed: 登录已过期"} | 2026-06-26 21:37:06 +0800 |
 | 素菜 | 陕北熬豆角 | dishes/vegetable_dish | 空 |  |  |  |  |
 | 素菜 | 上汤娃娃菜 | dishes/vegetable_dish/上汤娃娃菜 | 空 |  |  |  |  |
 | 素菜 | 手撕包菜 | dishes/vegetable_dish/手撕包菜 | 空 |  |  |  |  |

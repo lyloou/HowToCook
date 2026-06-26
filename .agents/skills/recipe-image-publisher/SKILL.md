@@ -15,6 +15,12 @@ This skill automates the HowToCook recipe image publishing loop:
 6. Publish the image to Xiaohongshu with `xhs post`.
 7. Update `recipe-image-publish-status.md`.
 
+Important:
+
+- In Mode B, if the host image tool already produced an image, reuse that exact image for the saved asset and for publishing.
+- Format conversion is allowed when needed for `{目录名}_recipe.jpg`, but do not regenerate with another model or another tool just to get a local file path.
+- The displayed image, saved image, and published image must be the same visual asset.
+
 ## Dependencies
 
 Use these skills when they are available:
@@ -101,6 +107,8 @@ The target image path is always:
 ```text
 {asset_dir}/{目录名}_recipe.jpg
 ```
+
+For Mode B, the host-generated image is the source of truth. Copy or convert that exact file into `image_path`; do not make a second generation call.
 
 ### 4. Publish to Xiaohongshu
 
