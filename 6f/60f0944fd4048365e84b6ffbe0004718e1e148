@@ -1,0 +1,44 @@
+AGENTS.md
+  s_0d380cf64d90a3::t_4904ee5ae23aa8 1-4,6-25,27-29,31-32
+  s_0d380cf64d90a3::t_617f5430d72b0b 5,26,30
+.agents/skills/recipe-image-publisher/scripts/status-table.js
+  s_a2c1ed83c733a1::t_af5e37d1935f9a 1-113,115-184
+  s_a2c1ed83c733a1::t_ebb9153b634ea5 114
+dishes/soup/玉米排骨汤/玉米排骨汤_prompt.md
+  s_a2c1ed83c733a1::t_8922964838fc7b 1-67
+garden-gpt-image-2/prompt/baizhuo-caixin-recipe-20260626-204509.md
+  s_a2c1ed83c733a1::t_05f255bbfedd81 1-57
+.agents/skills/recipe-image-publisher/SKILL.md
+  s_a2c1ed83c733a1::t_af5e37d1935f9a 1-168
+.agents/skills/recipe-image-publisher/evals/evals.json
+  s_a2c1ed83c733a1::t_af5e37d1935f9a 1-22
+recipe-image-publish-status.md
+  s_a2c1ed83c733a1::t_966d3e48deeacb 1-250,252-373
+  s_a2c1ed83c733a1::t_ee10215b5f6b2b 251
+garden-gpt-image-2/prompt/baizhuo-caixin-recipe-20260626-203843.md
+  s_a2c1ed83c733a1::t_aca3afddc77cbb 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "6f60f0944fd4048365e84b6ffbe0004718e1e148",
+  "prompts": {},
+  "sessions": {
+    "s_0d380cf64d90a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f03d6-b47b-7fe3-b540-afab09c605e5",
+        "model": "gpt-5.5"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_a2c1ed83c733a1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f03ed-20fd-7070-b239-6bba6b8c6360",
+        "model": "gpt-5.5"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    }
+  }
+}
