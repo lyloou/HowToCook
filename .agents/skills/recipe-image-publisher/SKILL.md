@@ -1,32 +1,17 @@
 ---
 name: recipe-image-publisher
-description: Use this skill for the HowToCook repo whenever the user wants to randomly pick an unpublished recipe from recipe-image-publish-status.md, generate a menu-style recipe image with the gpt-image-2 recipe-process-flowchart template, publish it to Xiaohongshu, and update the status table. This skill should trigger for Chinese requests like 随机生成并发布菜谱图, 从状态表挑一个菜谱发小红书, 菜谱图生成发布, or updating recipe-image-publish-status.md after image generation/posting.
+description: Use this skill in the HowToCook repo whenever the user wants to publish an already generated recipe image to Xiaohongshu and update recipe-image-publish-status.md. By default, randomly select one recipe whose 生成状态 is 生成成功 and 发布状态 is not 发布成功; also support sequential selection or a user-specified recipe name/path. Trigger for Chinese requests like 随机发布一个菜谱图, 发布已生成菜谱图到小红书, 顺序发布一个未发布菜谱, 指定菜谱发布, or 更新发布状态.
 ---
 
 # Recipe Image Publisher
 
-This skill automates the HowToCook recipe image publishing loop:
+This skill publishes one already generated HowToCook recipe image to Xiaohongshu and updates only the publishing columns in `recipe-image-publish-status.md`.
 
-1. Pick one unpublished recipe from `recipe-image-publish-status.md`.
-2. Read the recipe Markdown from `dishes/`.
-3. Create a menu-style recipe prompt using the `gpt-image-2` `recipe-process-flowchart` template.
-4. Save the prompt into the recipe asset directory as `{目录名}_prompt.md`.
-5. Generate the image as `{目录名}_recipe.jpg`.
-6. Publish the image to Xiaohongshu with `xhs post`.
-7. Update `recipe-image-publish-status.md`.
+It does not generate images. Use `recipe-image-generator` first when a recipe has no generated image.
 
-Important:
+## Dependency
 
-- In Mode B, if the host image tool already produced an image, reuse that exact image for the saved asset and for publishing.
-- Format conversion is allowed when needed for `{目录名}_recipe.jpg`, but do not regenerate with another model or another tool just to get a local file path.
-- The displayed image, saved image, and published image must be the same visual asset.
-
-## Dependencies
-
-Use these skills when they are available:
-
-- `gpt-image-2`: for mode detection and image prompt generation. Read `references/prompt-writing.md` and `references/storyboards-and-sequences/recipe-process-flowchart.md`.
-- `xiaohongshu-cli`: for every Xiaohongshu operation. Before any `xhs` command, run:
+Use `xiaohongshu-cli` for every Xiaohongshu operation. Before any `xhs` command, check authentication:
 
 ```bash
 xhs status --yaml >/dev/null && echo "AUTH_OK" || echo "AUTH_NEEDED"
@@ -34,143 +19,93 @@ xhs status --yaml >/dev/null && echo "AUTH_OK" || echo "AUTH_NEEDED"
 
 Do not parallelize Xiaohongshu requests.
 
-## Status Table
+## Selection
 
-The status table is `recipe-image-publish-status.md` in the repo root.
-
-Allowed status values:
-
-- `空`
-- `生成失败`
-- `发布失败`
-- `发布成功`
-
-Use `scripts/status-table.js` instead of manually editing table rows when selecting or updating records.
-
-## Workflow
-
-### 1. Select a recipe
-
-Run:
+Use the shared status script:
 
 ```bash
-node .agents/skills/recipe-image-publisher/scripts/status-table.js select
+node .agents/skills/recipe-image-publisher/scripts/status-table.js select-publish
 ```
 
-This returns JSON with:
+Selection behavior:
+
+- Default: randomly select a row where `生成状态` is `生成成功`, `发布状态` is not `发布成功`, and `生成图路径` is present.
+- Sequential: add `--mode sequential`.
+- Specific recipe: add `--name "<菜谱名>"` or `--dir "<目录路径>"`.
+
+Examples:
+
+```bash
+node .agents/skills/recipe-image-publisher/scripts/status-table.js select-publish
+node .agents/skills/recipe-image-publisher/scripts/status-table.js select-publish --mode sequential
+node .agents/skills/recipe-image-publisher/scripts/status-table.js select-publish --name "白灼菜心"
+node .agents/skills/recipe-image-publisher/scripts/status-table.js select-publish --dir "dishes/vegetable_dish/白灼菜心"
+```
+
+The command returns JSON with:
 
 - `name`
 - `type`
 - `dir`
 - `recipe_md`
-- `asset_dir`
-- `prompt_path`
 - `image_path`
+- generation and publishing status fields
 
-If the recipe Markdown is directly under a category directory, use a new asset directory named after the recipe. Example: `dishes/aquatic/红烧鱼.md` uses `dishes/aquatic/红烧鱼/红烧鱼_prompt.md` and `dishes/aquatic/红烧鱼/红烧鱼_recipe.jpg`.
+Before publishing, verify `image_path` exists and is the image you intend to post.
 
-### 2. Build and save the prompt
+## Build Xiaohongshu Content
 
-Read the selected recipe Markdown and extract:
+Read the selected recipe Markdown. Create:
 
-- title
-- servings or calculation notes
-- ingredients and tools
-- operation steps
-- time, difficulty, and calories if present
+- a concise food-oriented title
+- a body that summarizes ingredients and key steps
+- relevant hashtags
 
-Use the `recipe-process-flowchart` template as a menu-style recipe image, not a generic poster. The prompt should describe a vertical 3:4 image with:
+Avoid claiming personal experience beyond the recipe content.
 
-- top title and short subtitle
-- ingredient/tool list
-- 4-6 numbered cooking steps
-- final dish panel
-- clear Chinese text
-- natural food palette matching the dish
+## Publish
 
-Save the core prompt direction to `prompt_path`. Keep the prompt focused enough for reuse, and include the recipe facts used from the Markdown.
-
-### 3. Generate the image
-
-Follow `gpt-image-2` mode detection first:
-
-```bash
-node .agents/skills/gpt-image-2/scripts/check-mode.js --json
-```
-
-- Mode A: use the gpt-image-2 generation script.
-- Mode B: use the host-native image generation tool, then convert/copy the result to `image_path`.
-- Mode C: save the prompt and stop; update the table as `生成失败` with an explanation that no image tool was available.
-
-The target image path is always:
-
-```text
-{asset_dir}/{目录名}_recipe.jpg
-```
-
-For Mode B, the host-generated image is the source of truth. Copy or convert that exact file into `image_path`; do not make a second generation call.
-
-### 4. Publish to Xiaohongshu
-
-Check authentication before any other `xhs` command:
-
-```bash
-xhs status --yaml >/dev/null && echo "AUTH_OK" || echo "AUTH_NEEDED"
-```
-
-If authenticated, publish with:
+After authentication succeeds:
 
 ```bash
 xhs post --title "<title>" --body "<body>" --images "<image_path>" --json
 ```
 
-The title should be concise, food-oriented, and suitable for Xiaohongshu. The body should summarize the recipe steps and include relevant hashtags. Avoid claiming personal experience beyond the recipe content.
+Keep the JSON output for the status table.
 
-### 5. Update the status table
-
-On image generation failure:
-
-```bash
-node .agents/skills/recipe-image-publisher/scripts/status-table.js update \
-  --dir "<dir>" \
-  --name "<name>" \
-  --status "生成失败" \
-  --description "<short reason>" \
-  --image "<image_path>" \
-  --published-at "<Asia/Shanghai timestamp>"
-```
-
-On publishing failure:
-
-```bash
-node .agents/skills/recipe-image-publisher/scripts/status-table.js update \
-  --dir "<dir>" \
-  --name "<name>" \
-  --status "发布失败" \
-  --description "<short reason>" \
-  --image "<image_path>" \
-  --publish-info "<error summary>" \
-  --published-at "<Asia/Shanghai timestamp>"
-```
+## Update Publish Status
 
 On success:
 
 ```bash
-node .agents/skills/recipe-image-publisher/scripts/status-table.js update \
+node .agents/skills/recipe-image-publisher/scripts/status-table.js update-publish \
   --dir "<dir>" \
   --name "<name>" \
   --status "发布成功" \
-  --description "已生成菜单式菜谱图并发布到小红书" \
-  --image "<image_path>" \
+  --description "已发布到小红书" \
   --publish-info "<xhs JSON output>" \
   --published-at "<Asia/Shanghai timestamp>"
 ```
 
+On failure:
+
+```bash
+node .agents/skills/recipe-image-publisher/scripts/status-table.js update-publish \
+  --dir "<dir>" \
+  --name "<name>" \
+  --status "发布失败" \
+  --description "<short reason>" \
+  --publish-info "<error summary>" \
+  --published-at "<Asia/Shanghai timestamp>"
+```
+
+Do not change generation columns during publishing.
+
 ## Verification
 
-After every run, verify:
+After a publishing run, verify:
 
-- `prompt_path` exists.
-- `image_path` exists and is a JPEG when generation succeeded.
-- `recipe-image-publish-status.md` has exactly one updated row for the selected recipe.
+- `image_path` exists.
+- `recipe-image-publish-status.md` has exactly one updated publish row.
+- Generation columns for that row were not changed.
 - `npx markdownlint recipe-image-publish-status.md` passes.

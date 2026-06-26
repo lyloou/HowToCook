@@ -1,0 +1,21 @@
+{
+  "skill_name": "recipe-image-generator",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "按顺序从 recipe-image-publish-status.md 里挑一个还没生成的菜谱，生成菜单式菜谱图，并更新生成状态。",
+      "expected_output": "选择第一条生成状态为空的菜谱，保存 {目录名}_prompt.md 和 {目录名}_recipe.jpg，只更新生成状态、生成描述、生成图路径和生成时间。",
+      "files": [
+        "recipe-image-publish-status.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "指定白灼菜心，重新生成菜单式菜谱图，但不要发布。",
+      "expected_output": "选择名称为白灼菜心的记录，生成或覆盖对应 prompt/image，只更新生成相关列，不改变发布相关列。",
+      "files": [
+        "recipe-image-publish-status.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+---
+name: recipe-image-generator
+description: Use this skill in the HowToCook repo whenever the user wants to generate one menu-style recipe image from recipe-image-publish-status.md, update generation status, or create {目录名}_prompt.md and {目录名}_recipe.jpg for a recipe. By default, select the first recipe whose 生成状态 is 空; also support random selection or a user-specified recipe name/path. Trigger for Chinese requests like 依序生成一个菜谱图, 生成下一个菜单式菜谱图, 随机生成一个未生成菜谱图, 指定菜谱生成图片, or 更新生成状态.
+---
+
+# Recipe Image Generator
+
+This skill generates one menu-style recipe image for the HowToCook repo and updates only the generation columns in `recipe-image-publish-status.md`.
+
+It does not publish to Xiaohongshu. Use `recipe-image-publisher` for publishing already generated images.
+
+## Dependencies
+
+Use `gpt-image-2` for image generation:
+
+- Run mode detection before generating:
+
+```bash
+node .agents/skills/gpt-image-2/scripts/check-mode.js --json
+```
+
+- Read `references/prompt-writing.md`.
+- Read `references/storyboards-and-sequences/recipe-process-flowchart.md`.
+- Use the recipe process flowchart template as a menu-style recipe image, not a generic poster.
+
+## Selection
+
+Use the shared status script:
+
+```bash
+node .agents/skills/recipe-image-publisher/scripts/status-table.js select-generate
+```
+
+Selection behavior:
+
+- Default: sequentially select the first row where `生成状态` is `空`.
+- Random: add `--mode random`.
+- Specific recipe: add `--name "<菜谱名>"` or `--dir "<目录路径>"`.
+
+Examples:
+
+```bash
+node .agents/skills/recipe-image-publisher/scripts/status-table.js select-generate
+node .agents/skills/recipe-image-publisher/scripts/status-table.js select-generate --mode random
+node .agents/skills/recipe-image-publisher/scripts/status-table.js select-generate --name "白灼菜心"
+node .agents/skills/recipe-image-publisher/scripts/status-table.js select-generate --dir "dishes/vegetable_dish/白灼菜心"
+```
+
+The command returns JSON with:
+
+- `name`
+- `type`
+- `dir`
+- `recipe_md`
+- `asset_dir`
+- `prompt_path`
+- `image_path`
+
+## Prompt And Image Paths
+
+Save the prompt and generated image beside the recipe Markdown:
+
+```text
+{目录路径}/{目录名}_prompt.md
+{目录路径}/{目录名}_recipe.jpg
+```
+
+For example:
+
+```text
+dishes/vegetable_dish/白灼菜心/白灼菜心_prompt.md
+dishes/vegetable_dish/白灼菜心/白灼菜心_recipe.jpg
+```
+
+## Prompt Requirements
+
+Read the selected recipe Markdown and extract:
+
+- title
+- serving or calculation notes
+- ingredients and tools
+- operation steps
+- difficulty, calories, and time hints when present
+
+Build a vertical 3:4 menu-style recipe image prompt with:
+
+- top title and short subtitle
+- ingredient/tool list
+- 4-6 numbered cooking steps
+- final dish panel
+- clear Chinese text
+- a natural food palette matching the dish
+
+Keep the prompt reusable and factual. Include the recipe facts used from the Markdown in `prompt_path`.
+
+## Image Generation
+
+Follow `gpt-image-2` mode detection:
+
+- Mode A: use the gpt-image-2 generation script.
+- Mode B: use the host-native image generation tool, then copy or convert that exact generated image to `image_path`.
+- Mode C: save the prompt and stop; update generation as failed because no image tool was available.
+
+For Mode B, the host-generated image is the source of truth. Do not make a second generation call just to get a different local file.
+
+## Update Generation Status
+
+On success:
+
+```bash
+node .agents/skills/recipe-image-publisher/scripts/status-table.js update-generate \
+  --dir "<dir>" \
+  --name "<name>" \
+  --status "生成成功" \
+  --description "已生成菜单式菜谱图" \
+  --image "<image_path>" \
+  --generated-at "<Asia/Shanghai timestamp>"
+```
+
+On failure:
+
+```bash
+node .agents/skills/recipe-image-publisher/scripts/status-table.js update-generate \
+  --dir "<dir>" \
+  --name "<name>" \
+  --status "生成失败" \
+  --description "<short reason>" \
+  --image "<image_path if any>" \
+  --generated-at "<Asia/Shanghai timestamp>"
+```
+
+Do not change publish columns during generation.
+
+## Verification
+
+After a generation run, verify:
+
+- `prompt_path` exists.
+- `image_path` exists and is a JPEG when generation succeeded.
+- `recipe-image-publish-status.md` has exactly one updated generation row.
+- Publish columns for that row were not changed.
+- `npx markdownlint recipe-image-publish-status.md` passes.

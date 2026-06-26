@@ -3,20 +3,19 @@
   "evals": [
     {
       "id": 1,
-      "prompt": "从 recipe-image-publish-status.md 随机挑选一个空状态菜谱，生成菜单式菜谱图并发布到小红书，最后回写状态。",
-      "expected_output": "选中一条空状态菜谱，保存 {目录名}_prompt.md 和 {目录名}_recipe.jpg，发布小红书并把状态表更新为发布成功或失败。",
+      "prompt": "从 recipe-image-publish-status.md 随机挑一个已经生成但还没发布成功的菜谱图，发到小红书，并更新发布状态。",
+      "expected_output": "只从生成状态为生成成功且发布状态不是发布成功的记录中选择，发布现有生成图路径，只更新发布状态、发布描述、发布返回信息和发布时间。",
       "files": [
         "recipe-image-publish-status.md"
       ]
     },
     {
       "id": 2,
-      "prompt": "只帮我检查菜谱图发布状态表，随机选一个还没发布的菜谱并告诉我 prompt 和图片应该保存到哪里。",
-      "expected_output": "返回一个空状态菜谱，以及 recipe_md、asset_dir、prompt_path、image_path，不做真实发布。",
+      "prompt": "按顺序选一个已生成未发布的菜谱图，告诉我应该发布哪张图，不要重新生成图片。",
+      "expected_output": "选择第一条可发布记录，返回 recipe_md 和 image_path，不执行生成流程。",
       "files": [
         "recipe-image-publish-status.md"
       ]
     }
   ]
 }
-
