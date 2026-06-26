@@ -1,0 +1,41 @@
+.agents/skills/recipe-image-publisher/scripts/status-table.js
+  s_b9ffa029c389aa::t_b2ecfc087d45d5 131
+.agents/skills/recipe-image-generator/SKILL.md
+  s_b9ffa029c389aa::t_b2ecfc087d45d5 3,65,72,101,104,139
+.agents/skills/recipe-image-generator/evals/evals.json
+  s_b9ffa029c389aa::t_b2ecfc087d45d5 7
+dishes/aquatic/鳊鱼炖豆腐/鳊鱼炖豆腐_prompt.md
+  s_b9ffa029c389aa::t_ddbe515bb645f6 1-46
+.agents/skills/recipe-image-publisher/SKILL.md
+  s_b9ffa029c389aa::t_b2ecfc087d45d5 54,108
+recipe-image-publish-status.md
+  s_b9ffa029c389aa::t_45e6631087aa82 13
+  s_b9ffa029c389aa::t_72118f0e9e75bc 12
+  s_8d9117743f9e93::t_871b37fc70a093 11
+dishes/aquatic/蛏抱蛋/蛏抱蛋_prompt.md
+  s_b9ffa029c389aa::t_0c2d7ec8757879 1-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "949a63cc465f919b528cd17d942bce1959a01694",
+  "prompts": {},
+  "sessions": {
+    "s_8d9117743f9e93": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f04a9-d72f-7e73-9eaf-df63e67ca3d8",
+        "model": "gpt-5.5"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_b9ffa029c389aa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f048d-cccf-7300-97f3-e87471c9dff3",
+        "model": "gpt-5.5"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    }
+  }
+}
