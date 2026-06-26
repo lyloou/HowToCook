@@ -104,7 +104,7 @@ async function getAllMarkdown(dir) {
     const filePath = path.join(dir, file);
     if (ignorePaths.includes(file)) continue;
     const fileStat = await stat(filePath);
-    if (fileStat.isFile() && file.endsWith('.md')) {
+    if (fileStat.isFile() && file.endsWith('.md') && !file.endsWith('_prompt.md')) {
       paths.push({ path: dir, file });
     } else if (fileStat.isDirectory()) {
       const subFiles = await getAllMarkdown(filePath);

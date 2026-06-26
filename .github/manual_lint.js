@@ -283,7 +283,7 @@ async function main() {
   const errors = [];
   // 获取所有文件和 Markdown 文件路径
   const allPaths = await glob(ALL_FILES_GLOB);
-  const mdPaths = await glob(DISHES_GLOB);
+  const mdPaths = (await glob(DISHES_GLOB)).filter(p => !p.endsWith('_prompt.md'));
 
   // 检查文件大小和扩展名
   for (const p of allPaths) {
