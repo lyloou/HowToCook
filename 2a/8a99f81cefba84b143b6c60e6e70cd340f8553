@@ -1,0 +1,103 @@
+dishes/aquatic/葱烧海参/葱烧海参_prompt.md
+  s_b9ffa029c389aa::t_2de8015581aada 1-5,9-10,13-15,17-19,22
+  s_b9ffa029c389aa::t_f525f07dd2b783 6-8,11-12,16,20-21,23-46
+dishes/aquatic/红烧鱼头/红烧鱼头_prompt.md
+  s_b9ffa029c389aa::t_f04255ef603b75 1-28
+dishes/aquatic/混合烤鱼/烤鱼/烤鱼_prompt.md
+  s_b9ffa029c389aa::t_f04255ef603b75 1-27
+dishes/aquatic/酱炖蟹/酱炖蟹_prompt.md
+  s_b9ffa029c389aa::t_f04255ef603b75 1-27
+dishes/aquatic/干煎阿根廷红虾/干煎阿根廷红虾_prompt.md
+  s_b9ffa029c389aa::t_959a99a39e0a0f 1-46
+dishes/aquatic/黄油煎虾/黄油煎虾_prompt.md
+  s_b9ffa029c389aa::t_f04255ef603b75 1-26
+.agents/skills/recipe-image-generator/scripts/build-prompt.js
+  s_b9ffa029c389aa::t_1c3b4a8bdb73a5 109
+  s_b9ffa029c389aa::t_e2c09a90977c41 1-67,92-108,111-133
+  s_b9ffa029c389aa::t_faa33690adbfa6 68-70,76,85-86,88,90-91,110
+  s_b9ffa029c389aa::t_b50fa1522d7565 71-75,77-84,87,89
+dishes/aquatic/咖喱炒蟹/咖喱炒蟹_prompt.md
+  s_b9ffa029c389aa::t_210de3a1b32c36 1-28
+dishes/aquatic/葱油桂鱼/葱油桂鱼_prompt.md
+  s_b9ffa029c389aa::t_35af8f0d9e1c68 1-46
+dishes/aquatic/红烧鱼/红烧鱼_prompt.md
+  s_b9ffa029c389aa::t_ecd25df4888bed 1-47
+dishes/aquatic/鲤鱼炖白菜/鲤鱼炖白菜_prompt.md
+  s_5eaecaa7e9d5d0::t_c894fb4fece7d5 1-48
+dishes/meat_dish/清蒸鳜鱼/清蒸鳜鱼_prompt.md
+  s_787aaec503e13d::t_1fe779d24f2158 1-38
+dishes/aquatic/芥末黄油罗氏虾/芥末黄油罗氏虾_prompt.md
+  s_b9ffa029c389aa::t_f04255ef603b75 1-26
+dishes/soup/朱雀汤/朱雀汤_prompt.md
+  s_5666bdbfb69fd4::t_d716fa9d6f5e41 1-53
+recipe-image-publish-status.md
+  s_b9ffa029c389aa::t_27a77b03df5314 21
+  s_b9ffa029c389aa::t_c7a720286dabf6 24
+  s_5eaecaa7e9d5d0::t_0444b110d1f89f 25
+  s_c7292ca53bfe2d::t_d3e8720d539a6d 17
+  s_b9ffa029c389aa::t_57e102c3c74ff2 20
+  s_b9ffa029c389aa::t_7c2ac01b7d8345 19
+  s_787aaec503e13d::t_afae0eea312239 179
+  s_b9ffa029c389aa::t_fe182797daa28b 16
+  s_b9ffa029c389aa::t_707c700a083b4c 15
+  h_76a3716dbfb2d7 253
+  s_b9ffa029c389aa::t_ba65eca7b0f57a 14
+  s_b9ffa029c389aa::t_d5b830692b8363 18
+  s_b9ffa029c389aa::t_e06ce0ae89f8fa 23
+  s_b9ffa029c389aa::t_3573e56d8dbe5b 22
+dishes/aquatic/红烧鲤鱼/红烧鲤鱼_prompt.md
+  s_b9ffa029c389aa::t_0e304d32058e95 1-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "2a8a99f81cefba84b143b6c60e6e70cd340f8553",
+  "prompts": {},
+  "humans": {
+    "h_76a3716dbfb2d7": {
+      "author": "lilou <lyloou@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_5666bdbfb69fd4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f0802-f8c5-7df0-8af9-89620be6e2b2",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_5eaecaa7e9d5d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f05e0-d2bc-7d81-8dd1-7b6d987a9b57",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_787aaec503e13d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f07e8-f5ca-7a82-baa3-3da3df0ea3f1",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_b9ffa029c389aa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f048d-cccf-7300-97f3-e87471c9dff3",
+        "model": "gpt-5.5"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_c7292ca53bfe2d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f068b-5177-70b2-afd1-352b1a0d922c",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    }
+  }
+}
