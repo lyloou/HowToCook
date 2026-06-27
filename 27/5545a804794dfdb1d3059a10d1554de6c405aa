@@ -1,0 +1,147 @@
+dishes/drink/菠萝咖啡特调/菠萝咖啡特调_prompt.md
+  s_25a6254a07cf05::t_21a9f1e6b22e2d 5-40
+  s_25a6254a07cf05::t_78579984612ba0 2-4
+  s_25a6254a07cf05::t_c626069fe3b36a 1
+dishes/aquatic/蒜香黄油虾/蒜香黄油虾_prompt.md
+  s_25a6254a07cf05::t_199f73b5404883 5-6,9-17,19,21,25-44
+  s_25a6254a07cf05::t_09a57096130663 1-4,7-8,18,20,22-24
+dishes/dessert/戚风蛋糕/戚风蛋糕_prompt.md
+  s_25a6254a07cf05::t_e14e24ca843bfd 1-4,7-8,18,20,22-24
+  s_25a6254a07cf05::t_21a9f1e6b22e2d 5-6,9-17,19,21,25-44
+dishes/soup/黄瓜皮蛋汤/黄瓜皮蛋汤_prompt.md
+  s_25a6254a07cf05::t_21a9f1e6b22e2d 5-44
+  s_25a6254a07cf05::t_318b232bd790b2 2-4
+  s_25a6254a07cf05::t_bafb42a05db75b 1
+dishes/aquatic/小龙虾/小龙虾_prompt.md
+  s_25a6254a07cf05::t_84c1e539adcf58 5-6,9-17,19,21,25-44
+  s_25a6254a07cf05::t_d345834d83a93b 1-4,7-8,18,20,22-24
+recipe-image-publish-status.md
+  s_25a6254a07cf05::t_76d778c2b0ca7b 214
+  s_25a6254a07cf05::t_33aa40fa15fe56 163
+  s_25a6254a07cf05::t_cf6065c5a31463 27,253
+  s_25a6254a07cf05::t_bf01ad5fbda482 37
+  s_25a6254a07cf05::t_79ebeb1e6f26ca 67
+  s_25a6254a07cf05::t_47e0f62e973b73 29
+  s_25a6254a07cf05::t_074a62ff599ba6 34
+  s_25a6254a07cf05::t_84b26f5ca6fe45 36
+  s_25a6254a07cf05::t_0aeda50bade586 84
+  s_25a6254a07cf05::t_6a5e7026bef277 95
+  s_25a6254a07cf05::t_43df8b005c55aa 237
+  s_25a6254a07cf05::t_4a6485c11ba19f 263
+  s_25a6254a07cf05::t_867ae8efc06ff4 30
+  s_25a6254a07cf05::t_cde6826563ef11 38
+  s_25a6254a07cf05::t_5b5ba0cd9d3a95 278
+  s_25a6254a07cf05::t_7b941a2dd35125 35
+  s_25a6254a07cf05::t_f00874be4917e5 33
+  s_25a6254a07cf05::t_73cbda2b4fbc4b 31
+  s_fdfa6d001edef2::t_2e8f97564829a2 26
+  s_4a91f4f8b5e199::t_819910e7d46250 277
+  s_25a6254a07cf05::t_95e11a23b1186d 32
+  s_25a6254a07cf05::t_5266cd4aee27a3 28
+  s_25a6254a07cf05::t_e9d09c7476df37 254
+  s_25a6254a07cf05::t_53d825609518eb 322
+dishes/staple/蛋炒饭/蛋炒饭_prompt.md
+  s_25a6254a07cf05::t_21a9f1e6b22e2d 5-44
+  s_25a6254a07cf05::t_36a0c71db377a3 2-4
+  s_25a6254a07cf05::t_513c436cdfdd91 1
+dishes/meat_dish/鱼香茄子/鱼香茄子_prompt.md
+  s_25a6254a07cf05::t_21a9f1e6b22e2d 5-44
+  s_25a6254a07cf05::t_57a71185f7bfac 2-4
+  s_25a6254a07cf05::t_a52b04b59adb66 1
+dishes/aquatic/糖醋鲤鱼/糖醋鲤鱼_prompt.md
+  s_25a6254a07cf05::t_6734d55fc30606 1-4,7-8,18,20,22-24
+  s_25a6254a07cf05::t_199f73b5404883 5-6,9-17,19,21,25-44
+dishes/aquatic/响油鳝丝/响油鳝丝_prompt.md
+  s_25a6254a07cf05::t_6e4da8646f8f35 1-4,7-8,18,20,22-24
+  s_25a6254a07cf05::t_84c1e539adcf58 5-6,9-17,19,21,25-44
+dishes/aquatic/清蒸鲈鱼/清蒸鲈鱼_prompt.md
+  s_fdfa6d001edef2::t_315708dd83fcdb 1-53
+dishes/aquatic/蒜蓉虾/蒜蓉虾_prompt.md
+  s_25a6254a07cf05::t_199f73b5404883 5-6,9-15,17,19,23-41
+  s_25a6254a07cf05::t_09a57096130663 1-4,7-8,16,18,20-22
+dishes/staple/老干妈拌面/老干妈拌面_prompt.md
+  s_25a6254a07cf05::t_38528c7b9cc9e4 1-4,7-8,18,20,22-24
+  s_25a6254a07cf05::t_21a9f1e6b22e2d 5-6,9-17,19,21,25-44
+dishes/aquatic/阳朔啤酒鱼/阳朔啤酒鱼_prompt.md
+  s_25a6254a07cf05::t_84c1e539adcf58 5-6,9-17,19,21,25-44
+  s_25a6254a07cf05::t_56d8759c6313a5 1-4,7-8,18,20,22-24
+dishes/condiment/蒜香酱油/蒜香酱油_prompt.md
+  s_25a6254a07cf05::t_21a9f1e6b22e2d 5-39
+  s_25a6254a07cf05::t_20862ea9f9c0c6 2-4
+  s_25a6254a07cf05::t_1d67c35bb26085 1
+dishes/aquatic/清蒸生蚝/清蒸生蚝_prompt.md
+  s_a1f01f048d5d3f::t_82241e9850bda0 1-50
+dishes/aquatic/微波葱姜黑鳕鱼/微波葱姜黑鳕鱼_prompt.md
+  s_25a6254a07cf05::t_9b013645e62c67 1-4,7-8,19,21,23-25
+  s_25a6254a07cf05::t_199f73b5404883 5-6,9-18,20,22,26-45
+dishes/staple/醪糟小汤圆/醪糟小汤圆_prompt.md
+  s_4a91f4f8b5e199::t_99d6fb28e79c06 1-54
+dishes/aquatic/香煎翘嘴鱼/香煎翘嘴鱼_prompt.md
+  s_25a6254a07cf05::t_98a3f4a8c9df0e 1-4,7-8,18,20,22-24
+  s_25a6254a07cf05::t_84c1e539adcf58 5-6,9-17,19,21,25-44
+.agents/skills/recipe-image-generator/scripts/locate-host-image.js
+  s_25a6254a07cf05::t_36b0d863621005 45-48,65,70-77
+  s_25a6254a07cf05::t_6dd1e04e4261f1 1-44,49-64,66-69,78-90
+dishes/meat_dish/冷吃兔/冷吃兔_prompt.md
+  s_25a6254a07cf05::t_38528c7b9cc9e4 1-4,7-8,17,19,21-23
+  s_25a6254a07cf05::t_21a9f1e6b22e2d 5-6,9-16,18,20,24-43
+dishes/aquatic/水煮鱼/水煮鱼_prompt.md
+  s_25a6254a07cf05::t_199f73b5404883 5-6,9-18,20,22,26-47
+  s_25a6254a07cf05::t_09a57096130663 1-4,7-8,19,21,23-25
+.agents/skills/recipe-image-generator/SKILL.md
+  s_25a6254a07cf05::t_36b0d863621005 106,109-110,113
+  s_25a6254a07cf05::t_6dd1e04e4261f1 107-108,111-112,114
+dishes/aquatic/肉蟹煲/肉蟹煲_prompt.md
+  s_25a6254a07cf05::t_9c38bc53347c70 5-6,9-17,19,21,25-47
+  s_25a6254a07cf05::t_6d2befa54c3083 1-4,7-8,18,20,22-24
+dishes/aquatic/油焖大虾/油焖大虾_prompt.md
+  s_25a6254a07cf05::t_84c1e539adcf58 5-6,9-17,19,21,25-44
+  s_25a6254a07cf05::t_6e4da8646f8f35 1-4,7-8,18,20,22-24
+dishes/vegetable_dish/地三鲜/地三鲜_prompt.md
+  s_25a6254a07cf05::t_21a9f1e6b22e2d 5-44
+  s_25a6254a07cf05::t_b8e73469fcc7eb 2-4
+  s_25a6254a07cf05::t_8a069208f1fbde 1
+dishes/soup/紫菜蛋花汤/紫菜蛋花汤_prompt.md
+  s_25a6254a07cf05::t_21a9f1e6b22e2d 5-6,9-16,18,20,24-43
+  s_25a6254a07cf05::t_e14e24ca843bfd 1-4,7-8,17,19,21-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "275545a804794dfdb1d3059a10d1554de6c405aa",
+  "prompts": {},
+  "sessions": {
+    "s_25a6254a07cf05": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f086f-c9b7-74a3-b10c-7a5da9beee3b",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_4a91f4f8b5e199": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f0900-24d5-7383-90dd-8714640c0ab2",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_a1f01f048d5d3f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f083f-3a0d-7001-ac90-d080496047b6",
+        "model": "gpt-5.5"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_fdfa6d001edef2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f080f-eb0a-7943-afdd-f0d989bb835c",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    }
+  }
+}
