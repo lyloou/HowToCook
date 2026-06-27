@@ -1,0 +1,77 @@
+dishes/meat_dish/巴基斯坦牛肉咖喱/巴基斯坦牛肉咖喱_prompt.md
+  s_0c0fdf7b3b80e6::t_9c71b06c1a6f5f 1-32
+dishes/soup/排骨苦瓜汤/排骨苦瓜汤_prompt.md
+  s_0c0fdf7b3b80e6::t_9c71b06c1a6f5f 1-29
+dishes/vegetable_dish/金钱蛋/金钱蛋_prompt.md
+  s_0c0fdf7b3b80e6::t_9c71b06c1a6f5f 1-32
+dishes/soup/腊八粥/腊八粥_prompt.md
+  s_0c0fdf7b3b80e6::t_9c71b06c1a6f5f 1-32
+recipe-image-publish-status.md
+  s_0c0fdf7b3b80e6::t_903a8e1a3da2d8 322
+  s_0c0fdf7b3b80e6::t_9aed1b37f988e6 189
+  s_0c0fdf7b3b80e6::t_badc771a8c6066 26
+  s_0c0fdf7b3b80e6::t_0dc2d45494d1ec 166
+  s_0c0fdf7b3b80e6::t_2267330b5d3428 250
+  s_0c0fdf7b3b80e6::t_b062a44507bd9e 121
+  s_0c0fdf7b3b80e6::t_04a957f6b7bc51 251
+  s_0c0fdf7b3b80e6::t_696aed07086348 337
+  s_0c0fdf7b3b80e6::t_f641c241f35a2b 352
+  s_0c0fdf7b3b80e6::t_9285ba4b30360a 338
+  s_0c0fdf7b3b80e6::t_9b0936763d157c 243
+  s_b8adff8406a4bf::t_c71ec114b9cef0 162
+  s_0c0fdf7b3b80e6::t_f54b5a89c1f866 116
+  s_0c0fdf7b3b80e6::t_2b26d4adfc0837 136
+  s_0c0fdf7b3b80e6::t_2bc84f601a7ce6 244
+  s_0c0fdf7b3b80e6::t_072db84d690ae4 339
+  s_0c0fdf7b3b80e6::t_bfe2ccacb8b96b 240
+  s_0c0fdf7b3b80e6::t_9daf1286963e16 348
+dishes/soup/银耳莲子粥/银耳莲子粥_prompt.md
+  s_0c0fdf7b3b80e6::t_9c71b06c1a6f5f 1-32
+dishes/vegetable_dish/凉拌油麦菜/凉拌油麦菜_prompt.md
+  s_0c0fdf7b3b80e6::t_9c71b06c1a6f5f 1-30
+dishes/vegetable_dish/金针菇日本豆腐煲/金针菇日本豆腐煲_prompt.md
+  s_0c0fdf7b3b80e6::t_9c71b06c1a6f5f 1-29
+dishes/vegetable_dish/芹菜拌茶树菇/芹菜拌茶树菇_prompt.md
+  s_0c0fdf7b3b80e6::t_9c71b06c1a6f5f 1-32
+dishes/meat_dish/糖醋里脊/糖醋里脊_prompt.md
+  s_0c0fdf7b3b80e6::t_9c71b06c1a6f5f 1-32
+dishes/soup/羊肉汤/羊肉汤_prompt.md
+  s_0c0fdf7b3b80e6::t_9c71b06c1a6f5f 1-32
+dishes/vegetable_dish/椒盐玉米/椒盐玉米_prompt.md
+  s_0c0fdf7b3b80e6::t_9c71b06c1a6f5f 1-32
+dishes/meat_dish/红烧肉/南派红烧肉/南派红烧肉_prompt.md
+  s_0c0fdf7b3b80e6::t_9c71b06c1a6f5f 1-32
+dishes/meat_dish/老式锅包肉/老式锅包肉_prompt.md
+  s_b8adff8406a4bf::t_4f256aa549ce76 11,22-27
+  s_b8adff8406a4bf::t_6303f0ed9669ec 1-10,12-21,28-32
+dishes/meat_dish/卤菜/卤菜_prompt.md
+  s_0c0fdf7b3b80e6::t_9c71b06c1a6f5f 1-32
+dishes/meat_dish/冬瓜酿肉/冬瓜酿肉_prompt.md
+  s_0c0fdf7b3b80e6::t_9c71b06c1a6f5f 1-32
+dishes/soup/奶油蘑菇汤/奶油蘑菇汤_prompt.md
+  s_0c0fdf7b3b80e6::t_9c71b06c1a6f5f 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "9dd0f3a6c5aa88db24fde1f4ce8b7f221e014f7e",
+  "prompts": {},
+  "sessions": {
+    "s_0c0fdf7b3b80e6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f0923-1c6f-7e90-9913-effe299e917b",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_b8adff8406a4bf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f0939-a0d1-71e1-89c7-c632695f6be1",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    }
+  }
+}
