@@ -103,6 +103,15 @@ Follow `gpt-image-2` mode detection:
 
 For Mode B, the host-generated image is the source of truth. Do not make a second generation call just to get a different local file. Prefer `{目录名}_recipe.png`; only convert to JPEG as a fallback if a downstream tool rejects PNG.
 
+For Mode B, decide the real target path before image generation, then materialize the host-generated image directly into that path after generation. Do not scan the whole home directory. Prefer the Codex host cache first:
+
+```bash
+node .agents/skills/recipe-image-generator/scripts/locate-host-image.js \
+  --copy-to "<image_path>"
+```
+
+This script checks the newest session folders under `~/.codex/generated_images/`, finds the latest PNG or JPEG, and copies it to the exact recipe `image_path`. Only ask the user for the exact path or do a broader fallback search if this lookup fails.
+
 ## Update Generation Status
 
 On success:
