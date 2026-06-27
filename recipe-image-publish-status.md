@@ -11,18 +11,18 @@
 | 水产 | 白灼虾 | dishes/aquatic/白灼虾 | 生成成功 | 已生成菜单式菜谱图 | dishes/aquatic/白灼虾/白灼虾_recipe.jpg | 2026-06-26 23:57:00 +0800 | 发布成功 | 已发布到小红书 | {"ok":true,"schema_version":"1","data":{"id":"6a3ea293000000000f01403a","score":10}} | 2026-06-27 00:03:30 +0800 |
 | 水产 | 鳊鱼炖豆腐 | dishes/aquatic/鳊鱼炖豆腐 | 生成成功 | 已生成菜单式菜谱图 | dishes/aquatic/鳊鱼炖豆腐/鳊鱼炖豆腐_recipe.jpg | 2026-06-27 00:03:00 +0800 | 空 |  |  |  |
 | 水产 | 蛏抱蛋 | dishes/aquatic/蛏抱蛋 | 生成成功 | 已生成菜单式菜谱图 | dishes/aquatic/蛏抱蛋/蛏抱蛋_recipe.png | 2026-06-27 00:15:00 +0800 | 空 |  |  |  |
-| 水产 | 葱烧海参 | dishes/aquatic/葱烧海参 | 空 |  |  |  | 空 |  |  |  |
-| 水产 | 葱油桂鱼 | dishes/aquatic/葱油桂鱼 | 空 |  |  |  | 空 |  |  |  |
-| 水产 | 干煎阿根廷红虾 | dishes/aquatic/干煎阿根廷红虾 | 空 |  |  |  | 空 |  |  |  |
-| 水产 | 红烧鲤鱼 | dishes/aquatic/红烧鲤鱼 | 空 |  |  |  | 空 |  |  |  |
-| 水产 | 红烧鱼 | dishes/aquatic/红烧鱼 | 空 |  |  |  | 空 |  |  |  |
-| 水产 | 红烧鱼头 | dishes/aquatic/红烧鱼头 | 空 |  |  |  | 空 |  |  |  |
-| 水产 | 黄油煎虾 | dishes/aquatic/黄油煎虾 | 空 |  |  |  | 空 |  |  |  |
-| 水产 | 烤鱼 | dishes/aquatic/混合烤鱼/烤鱼 | 空 |  |  |  | 空 |  |  |  |
-| 水产 | 酱炖蟹 | dishes/aquatic/酱炖蟹 | 空 |  |  |  | 空 |  |  |  |
-| 水产 | 芥末黄油罗氏虾 | dishes/aquatic/芥末黄油罗氏虾 | 空 |  |  |  | 空 |  |  |  |
-| 水产 | 咖喱炒蟹 | dishes/aquatic/咖喱炒蟹 | 空 |  |  |  | 空 |  |  |  |
-| 水产 | 鲤鱼炖白菜 | dishes/aquatic/鲤鱼炖白菜 | 空 |  |  |  | 空 |  |  |  |
+| 水产 | 葱烧海参 | dishes/aquatic/葱烧海参 | 生成成功 | 已生成菜单式菜谱图 | dishes/aquatic/葱烧海参/葱烧海参_recipe.png | 2026-06-27 00:25:00 +0800 | 空 |  |  |  |
+| 水产 | 葱油桂鱼 | dishes/aquatic/葱油桂鱼 | 生成成功 | 已生成菜单式菜谱图 | dishes/aquatic/葱油桂鱼/葱油桂鱼_recipe.png | 2026-06-27 00:29:00 +0800 | 空 |  |  |  |
+| 水产 | 干煎阿根廷红虾 | dishes/aquatic/干煎阿根廷红虾 | 生成成功 | 已生成菜单式菜谱图；图中文字可能需发布前复核 | dishes/aquatic/干煎阿根廷红虾/干煎阿根廷红虾_recipe.png | 2026-06-27 00:32:00 +0800 | 空 |  |  |  |
+| 水产 | 红烧鲤鱼 | dishes/aquatic/红烧鲤鱼 | 生成成功 | 已生成菜单式菜谱图 | dishes/aquatic/红烧鲤鱼/红烧鲤鱼_recipe.png | 2026-06-27 00:36:00 +0800 | 发布成功 | 已发布到小红书 | {"ok":true,"schema_version":"1","data":{"id":"6a3f511c0000000021014e2a","score":10}} | 2026-06-27 12:27:03 +0800 |
+| 水产 | 红烧鱼 | dishes/aquatic/红烧鱼 | 生成成功 | 已生成菜单式菜谱图 | dishes/aquatic/红烧鱼/红烧鱼_recipe.png | 2026-06-27 00:40:00 +0800 | 空 |  |  |  |
+| 水产 | 红烧鱼头 | dishes/aquatic/红烧鱼头 | 生成成功 | 已生成菜单式菜谱图 | dishes/aquatic/红烧鱼头/红烧鱼头_recipe.png | 2026-06-27 00:46:57 +0800 | 空 |  |  |  |
+| 水产 | 黄油煎虾 | dishes/aquatic/黄油煎虾 | 生成成功 | 已生成菜单式菜谱图 | dishes/aquatic/黄油煎虾/黄油煎虾_recipe.png | 2026-06-27 00:48:52 +0800 | 空 |  |  |  |
+| 水产 | 烤鱼 | dishes/aquatic/混合烤鱼/烤鱼 | 生成成功 | 已生成菜单式菜谱图 | dishes/aquatic/混合烤鱼/烤鱼/烤鱼_recipe.png | 2026-06-27 00:51:07 +0800 | 空 |  |  |  |
+| 水产 | 酱炖蟹 | dishes/aquatic/酱炖蟹 | 生成成功 | 已生成菜单式菜谱图 | dishes/aquatic/酱炖蟹/酱炖蟹_recipe.png | 2026-06-27 00:53:23 +0800 | 空 |  |  |  |
+| 水产 | 芥末黄油罗氏虾 | dishes/aquatic/芥末黄油罗氏虾 | 生成失败 | 图中文字多次把“芥末”误写为“芥未”，未落盘成品图 |  | 2026-06-27 00:58:46 +0800 | 空 |  |  |  |
+| 水产 | 咖喱炒蟹 | dishes/aquatic/咖喱炒蟹 | 生成成功 | 已生成菜单式菜谱图 | dishes/aquatic/咖喱炒蟹/咖喱炒蟹_recipe.png | 2026-06-27 01:02:13 +0800 | 空 |  |  |  |
+| 水产 | 鲤鱼炖白菜 | dishes/aquatic/鲤鱼炖白菜 | 生成成功 | 已生成菜单式菜谱图 | dishes/aquatic/鲤鱼炖白菜/鲤鱼炖白菜_recipe.png | 2026-06-27 05:46:55 +0800 | 空 |  |  |  |
 | 水产 | 清蒸鲈鱼 | dishes/aquatic/清蒸鲈鱼 | 空 |  |  |  | 空 |  |  |  |
 | 水产 | 清蒸生蚝 | dishes/aquatic/清蒸生蚝 | 空 |  |  |  | 空 |  |  |  |
 | 水产 | 肉蟹煲 | dishes/aquatic/肉蟹煲 | 空 |  |  |  | 空 |  |  |  |
@@ -176,7 +176,7 @@
 | 荤菜 | 黔式腊肠娃娃菜 | dishes/meat_dish/黔式腊肠娃娃菜 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 青椒酿 | dishes/meat_dish/青椒酿 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 青椒土豆炒肉 | dishes/meat_dish/青椒土豆炒肉 | 空 |  |  |  | 空 |  |  |  |
-| 荤菜 | 清蒸鳜鱼 | dishes/meat_dish/清蒸鳜鱼 | 空 |  |  |  | 空 |  |  |  |
+| 荤菜 | 清蒸鳜鱼 | dishes/meat_dish/清蒸鳜鱼 | 生成成功 | 已生成菜单式菜谱图 | dishes/meat_dish/清蒸鳜鱼/清蒸鳜鱼_recipe.jpg | 2026-06-27 15:16:11 +0800 | 发布成功 | 已发布到小红书 | {"ok":true,"schema_version":"1","data":{"id":"6a3f78e7000000000f01fc84","score":10}} | 2026-06-27 15:17:05 +0800 |
 | 荤菜 | 肉饼炖蛋 | dishes/meat_dish/肉饼炖蛋 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 杀猪菜 | dishes/meat_dish/杀猪菜 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 山西过油肉 | dishes/meat_dish/山西过油肉 | 空 |  |  |  | 空 |  |  |  |
@@ -250,7 +250,7 @@
 | 汤羹 | 羊肉汤 | dishes/soup/羊肉汤 | 空 |  |  |  | 空 |  |  |  |
 | 汤羹 | 银耳莲子粥 | dishes/soup/银耳莲子粥 | 空 |  |  |  | 空 |  |  |  |
 | 汤羹 | 玉米排骨汤 | dishes/soup/玉米排骨汤 | 生成成功 | 已生成菜单式菜谱图并发布到小红书 | dishes/soup/玉米排骨汤/玉米排骨汤_recipe.jpg |  | 发布成功 | 已生成菜单式菜谱图并发布到小红书 | {"ok":true,"schema_version":"1","data":{"score":10,"id":"6a3e7c33000000001003ecdb"}} | 2026-06-26 21:18:53 +0800 |
-| 汤羹 | 朱雀汤 | dishes/soup/朱雀汤 | 空 |  |  |  | 空 |  |  |  |
+| 汤羹 | 朱雀汤 | dishes/soup/朱雀汤 | 生成成功 | 已生成菜单式菜谱图 | dishes/soup/朱雀汤/朱雀汤_recipe.png | 2026-06-27 15:46:58 +0800 | 空 |  ||  |
 | 汤羹 | 紫菜蛋花汤 | dishes/soup/紫菜蛋花汤 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 炒方便面 | dishes/staple/炒方便面 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 炒河粉 | dishes/staple/炒河粉 | 空 |  |  |  | 空 |  |  |  |
