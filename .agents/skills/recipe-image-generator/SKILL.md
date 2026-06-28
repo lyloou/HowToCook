@@ -93,6 +93,20 @@ Build a vertical 3:4 menu-style recipe image prompt with:
 
 Keep the prompt reusable and factual. Include the recipe facts used from the Markdown in `prompt_path`.
 
+By default, add a small red Chinese seal reading `小样`:
+
+- Do not use a large translucent watermark.
+- Render `小样` as a small red seal / stamp integrated into the design.
+- Place it near the lower-right area, title area, or final dish area without blocking key text or numbered steps.
+
+Enforce continuity across the step panels and final dish:
+
+- Step `N+1` should visually continue from step `N` when the recipe implies a sequential state change.
+- Later steps must not revert to an earlier raw state unless the recipe explicitly says so.
+- Ingredient size, cut shape, and portion appearance should stay consistent across steps and the final dish.
+- The final dish should match the accumulated process shown in the steps rather than looking like a different recipe or an earlier intermediate state.
+- For recipes with repeated heating / steaming / baking stages, later panels must reflect the already-processed state from earlier panels.
+
 ## Image Generation
 
 Follow `gpt-image-2` mode detection:

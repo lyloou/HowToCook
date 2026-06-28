@@ -39,21 +39,21 @@
 | 早餐 | 茶叶蛋 | dishes/breakfast/茶叶蛋 | 生成成功 | 已生成菜单式菜谱图（含小样水印） | dishes/breakfast/茶叶蛋/茶叶蛋_recipe.png | 2026-06-27 22:43:05 +0800 | 空 |  |  |  |
 | 早餐 | 蛋煎糍粑 | dishes/breakfast/蛋煎糍粑 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/breakfast/蛋煎糍粑/蛋煎糍粑_recipe.png | 2026-06-27 22:49:52 +0800 | 发布成功 | 已发布到小红书 | {"ok":true,"schema_version":"1","data":{"score":10,"id":"6a4070f1000000001101760e"}} | 2026-06-28 08:55:39 +0800 |
 | 早餐 | 桂圆红枣粥 | dishes/breakfast/桂圆红枣粥 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/breakfast/桂圆红枣粥/桂圆红枣粥_recipe.png | 2026-06-27 22:56:34 +0800 | 空 |  |  |  |
-| 早餐 | 韩国麻药鸡蛋 | dishes/breakfast/韩国麻药鸡蛋 | 空 |  |  |  | 空 |  |  |  |
-| 早餐 | 鸡蛋三明治 | dishes/breakfast/鸡蛋三明治 | 空 |  |  |  | 空 |  |  |  |
-| 早餐 | 煎饺 | dishes/breakfast/煎饺 | 空 |  |  |  | 空 |  |  |  |
-| 早餐 | 金枪鱼酱三明治 | dishes/breakfast/金枪鱼酱三明治 | 空 |  |  |  | 空 |  |  |  |
-| 早餐 | 空气炸锅面包片 | dishes/breakfast/空气炸锅面包片 | 空 |  |  |  | 空 |  |  |  |
-| 早餐 | 美式炒蛋 | dishes/breakfast/美式炒蛋 | 空 |  |  |  | 空 |  |  |  |
-| 早餐 | 牛奶燕麦 | dishes/breakfast/牛奶燕麦 | 空 |  |  |  | 空 |  |  |  |
-| 早餐 | 手抓饼 | dishes/breakfast/手抓饼 | 空 |  |  |  | 空 |  |  |  |
-| 早餐 | 水煮玉米 | dishes/breakfast/水煮玉米 | 空 |  |  |  | 空 |  |  |  |
-| 早餐 | 苏格兰蛋 | dishes/breakfast/苏格兰蛋 | 空 |  |  |  | 空 |  |  |  |
-| 早餐 | 太阳蛋 | dishes/breakfast/太阳蛋 | 空 |  |  |  | 空 |  |  |  |
-| 早餐 | 溏心蛋 | dishes/breakfast/溏心蛋 | 空 |  |  |  | 空 |  |  |  |
-| 早餐 | 吐司果酱 | dishes/breakfast/吐司果酱 | 空 |  |  |  | 空 |  |  |  |
-| 早餐 | 完美水煮蛋 | dishes/breakfast/完美水煮蛋 | 空 |  |  |  | 空 |  |  |  |
-| 早餐 | 微波炉蛋糕 | dishes/breakfast/微波炉蛋糕 | 空 |  |  |  | 空 |  |  |  |
+| 早餐 | 韩国麻药鸡蛋 | dishes/breakfast/韩国麻药鸡蛋 | 生成成功 | 已生成菜单式菜谱图 | dishes/breakfast/韩国麻药鸡蛋/韩国麻药鸡蛋_recipe.png | 2026-06-28 11:09:39 +0800 | 空 |  |  |  |
+| 早餐 | 鸡蛋三明治 | dishes/breakfast/鸡蛋三明治 | 生成成功 | 已生成菜单式菜谱图 | dishes/breakfast/鸡蛋三明治/鸡蛋三明治_recipe.png | 2026-06-28 11:11:19 +0800 | 空 |  |  |  |
+| 早餐 | 煎饺 | dishes/breakfast/煎饺 | 生成成功 | 已生成菜单式菜谱图 | dishes/breakfast/煎饺/煎饺_recipe.png | 2026-06-28 11:13:01 +0800 | 空 |  |  |  |
+| 早餐 | 金枪鱼酱三明治 | dishes/breakfast/金枪鱼酱三明治 | 生成成功 | 已生成菜单式菜谱图 | dishes/breakfast/金枪鱼酱三明治/金枪鱼酱三明治_recipe.png | 2026-06-28 11:14:55 +0800 | 空 |  |  |  |
+| 早餐 | 空气炸锅面包片 | dishes/breakfast/空气炸锅面包片 | 生成成功 | 已生成菜单式菜谱图 | dishes/breakfast/空气炸锅面包片/空气炸锅面包片_recipe.png | 2026-06-28 11:16:47 +0800 | 空 |  |  |  |
+| 早餐 | 美式炒蛋 | dishes/breakfast/美式炒蛋 | 生成成功 | 已生成菜单式菜谱图 | dishes/breakfast/美式炒蛋/美式炒蛋_recipe.png | 2026-06-28 11:21:54 +0800 | 空 |  |  |  |
+| 早餐 | 牛奶燕麦 | dishes/breakfast/牛奶燕麦 | 生成成功 | 已生成菜单式菜谱图 | dishes/breakfast/牛奶燕麦/牛奶燕麦_recipe.png | 2026-06-28 11:24:33 +0800 | 空 |  |  |  |
+| 早餐 | 手抓饼 | dishes/breakfast/手抓饼 | 生成成功 | 已生成菜单式菜谱图 | dishes/breakfast/手抓饼/手抓饼_recipe.png | 2026-06-28 11:26:43 +0800 | 空 |  |  |  |
+| 早餐 | 水煮玉米 | dishes/breakfast/水煮玉米 | 生成成功 | 已生成菜单式菜谱图 | dishes/breakfast/水煮玉米/水煮玉米_recipe.png | 2026-06-28 11:28:31 +0800 | 空 |  |  |  |
+| 早餐 | 苏格兰蛋 | dishes/breakfast/苏格兰蛋 | 生成成功 | 已生成菜单式菜谱图 | dishes/breakfast/苏格兰蛋/苏格兰蛋_recipe.png | 2026-06-28 11:30:30 +0800 | 空 |  |  |  |
+| 早餐 | 太阳蛋 | dishes/breakfast/太阳蛋 | 生成成功 | 已生成菜单式菜谱图 | dishes/breakfast/太阳蛋/太阳蛋_recipe.png | 2026-06-28 11:37:52 +0800 | 空 |  |  |  |
+| 早餐 | 溏心蛋 | dishes/breakfast/溏心蛋 | 生成成功 | 已生成菜单式菜谱图 | dishes/breakfast/溏心蛋/溏心蛋_recipe.png | 2026-06-28 11:40:16 +0800 | 空 |  |  |  |
+| 早餐 | 吐司果酱 | dishes/breakfast/吐司果酱 | 生成成功 | 已生成菜单式菜谱图 | dishes/breakfast/吐司果酱/吐司果酱_recipe.png | 2026-06-28 11:42:46 +0800 | 空 |  |  |  |
+| 早餐 | 完美水煮蛋 | dishes/breakfast/完美水煮蛋 | 生成成功 | 已生成菜单式菜谱图 | dishes/breakfast/完美水煮蛋/完美水煮蛋_recipe.png | 2026-06-28 11:45:47 +0800 | 空 |  |  |  |
+| 早餐 | 微波炉蛋糕 | dishes/breakfast/微波炉蛋糕 | 生成成功 | 已生成菜单式菜谱图 | dishes/breakfast/微波炉蛋糕/微波炉蛋糕_recipe.png | 2026-06-28 11:49:19 +0800 | 空 |  |  |  |
 | 早餐 | 微波炉荷包蛋 | dishes/breakfast/微波炉荷包蛋 | 空 |  |  |  | 空 |  |  |  |
 | 早餐 | 微波炉蒸蛋 | dishes/breakfast/微波炉蒸蛋 | 空 |  |  |  | 空 |  |  |  |
 | 早餐 | 温泉蛋 | dishes/breakfast/温泉蛋 | 空 |  |  |  | 空 |  |  |  |
@@ -272,7 +272,7 @@
 | 主食 | 鲣鱼海苔玉米饭 | dishes/staple/鲣鱼海苔玉米饭 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 酱拌荞麦面 | dishes/staple/酱拌荞麦面 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 韭菜盒子 | dishes/staple/韭菜盒子 | 空 |  |  |  | 空 |  |  |  |
-| 主食 | 可乐炒饭 | dishes/staple/可乐炒饭 | 空 |  |  |  | 空 |  |  |  |
+| 主食 | 可乐炒饭 | dishes/staple/可乐炒饭 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/staple/可乐炒饭/可乐炒饭_recipe.png | 2026-06-28 10:44:49 +0800 | 空 |  |  |  |
 | 主食 | 空气炸锅照烧鸡饭 | dishes/staple/空气炸锅照烧鸡饭 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 醪糟小汤圆 | dishes/staple/醪糟小汤圆 | 生成成功 | 已生成菜单式菜谱图 | dishes/staple/醪糟小汤圆/醪糟小汤圆_recipe.jpg | 2026-06-27 20:18:38 +0800 | 发布成功 | 已发布到小红书 | {"ok":true,"schema_version":"1","data":{"id":"6a3fbfe10000000011014886","score":10}} | 2026-06-27 20:19:58 +0800 |
 | 主食 | 老干妈拌面 | dishes/staple/老干妈拌面 | 生成成功 | 已生成菜单式菜谱图 | dishes/staple/老干妈拌面/老干妈拌面_recipe.png | 2026-06-27 20:31:15 +0800 | 空 |  |  |  |
@@ -285,7 +285,7 @@
 | 主食 | 麻油拌面 | dishes/staple/麻油拌面 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 电饭煲蒸米饭 | dishes/staple/米饭/电饭煲蒸米饭 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 煮锅蒸米饭 | dishes/staple/米饭/煮锅蒸米饭 | 空 |  |  |  | 空 |  |  |  |
-| 主食 | 披萨饼皮 | dishes/staple/披萨饼皮 | 空 |  |  |  | 空 |  |  |  |
+| 主食 | 披萨饼皮 | dishes/staple/披萨饼皮 | 生成成功 | 已生成菜单式菜谱图 | dishes/staple/披萨饼皮/披萨饼皮_recipe.png | 2026-06-28 11:01:08 +0800 | 空 |  |  |  |
 | 主食 | 热干面 | dishes/staple/热干面 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 日式肥牛丼饭 | dishes/staple/日式肥牛丼饭 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 日式咖喱饭 | dishes/staple/日式咖喱饭 | 空 |  |  |  | 空 |  |  |  |
@@ -306,7 +306,7 @@
 | 主食 | 鹰嘴豆炸饼 | dishes/staple/鹰嘴豆炸饼 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 炸酱面 | dishes/staple/炸酱面 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 照烧鸡腿饭 | dishes/staple/照烧鸡腿饭 | 空 |  |  |  | 空 |  |  |  |
-| 主食 | 蒸卤面 | dishes/staple/蒸卤面 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/staple/蒸卤面/蒸卤面_recipe.png | 2026-06-28 09:43:22 +0800 | 空 |  |  |  |
+| 主食 | 蒸卤面 | dishes/staple/蒸卤面 | 生成成功 | 已重新生成菜单式菜谱图（含小样红印章） | dishes/staple/蒸卤面/蒸卤面_recipe.png | 2026-06-28 10:06:18 +0800 | 空 |  |  |  |
 | 主食 | 中式馅饼 | dishes/staple/中式馅饼 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 猪油拌饭 | dishes/staple/猪油拌饭 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 煮泡面加蛋 | dishes/staple/煮泡面加蛋 | 空 |  |  |  | 空 |  |  |  |
