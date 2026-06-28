@@ -1,0 +1,82 @@
+dishes/breakfast/水煮玉米/水煮玉米_prompt.md
+  s_09e8f6e3e6bde9::t_f34b77c3d2f10d 1-30
+dishes/breakfast/煎饺/煎饺_prompt.md
+  s_09e8f6e3e6bde9::t_6522cc8d96869c 1-32
+dishes/staple/可乐炒饭/可乐炒饭_prompt.md
+  s_04b00db7cdb6fc::t_a5d642b0baa5a7 1-59
+dishes/staple/蒸卤面/蒸卤面_prompt.md
+  s_04b00db7cdb6fc::t_e7170e0e36b6bf 53-58
+recipe-image-publish-status.md
+  s_09e8f6e3e6bde9::t_ffcd8c310321e5 48
+  s_09e8f6e3e6bde9::t_69b087ae08b1cf 44
+  s_09e8f6e3e6bde9::t_df6644cac8d54e 42
+  s_09e8f6e3e6bde9::t_d1d09c87e2ba7a 47
+  s_09e8f6e3e6bde9::t_f907f0ef845866 55
+  s_09e8f6e3e6bde9::t_0ffab6ea4fc8ce 56
+  s_09e8f6e3e6bde9::t_3a02a27bc9b8b5 43
+  s_09e8f6e3e6bde9::t_997575d3aaae01 46
+  s_09e8f6e3e6bde9::t_e66301edca6377 49
+  s_09e8f6e3e6bde9::t_427eedf147e2c9 52
+  s_09e8f6e3e6bde9::t_4ca93b8dc3b92d 45
+  s_09e8f6e3e6bde9::t_2b73be2044c8be 53
+  s_09e8f6e3e6bde9::t_11b3ba93e008cf 50
+  s_09e8f6e3e6bde9::t_83ec2ce474b8b9 54
+  s_04b00db7cdb6fc::t_ae3fcb4ce8cd64 275
+  s_04b00db7cdb6fc::t_bd8384f12489fd 309
+  s_09e8f6e3e6bde9::t_15b6c554c899da 51
+  s_09e8f6e3e6bde9::t_8ba284f9e6e8f2 288
+.agents/skills/recipe-image-generator/SKILL.md
+  s_04b00db7cdb6fc::t_5218d3518c6ec0 96-109
+dishes/breakfast/空气炸锅面包片/空气炸锅面包片_prompt.md
+  s_09e8f6e3e6bde9::t_12de69482ee552 1-30
+dishes/breakfast/太阳蛋/太阳蛋_prompt.md
+  s_09e8f6e3e6bde9::t_b9d986c43b5935 1-32
+dishes/breakfast/金枪鱼酱三明治/金枪鱼酱三明治_prompt.md
+  s_09e8f6e3e6bde9::t_223bc93f2466b0 1-31
+dishes/breakfast/吐司果酱/吐司果酱_prompt.md
+  s_09e8f6e3e6bde9::t_ad7c03a9592e4e 1-31
+dishes/breakfast/鸡蛋三明治/鸡蛋三明治_prompt.md
+  s_09e8f6e3e6bde9::t_8c9b15208aa864 1-32
+dishes/breakfast/苏格兰蛋/苏格兰蛋_prompt.md
+  s_09e8f6e3e6bde9::t_aadf6841c2db33 1-32
+dishes/breakfast/韩国麻药鸡蛋/韩国麻药鸡蛋_prompt.md
+  s_09e8f6e3e6bde9::t_5c60a27b844eab 1-32
+dishes/breakfast/微波炉蛋糕/微波炉蛋糕_prompt.md
+  s_09e8f6e3e6bde9::t_9f0ef7203ea8d1 1-30
+dishes/breakfast/牛奶燕麦/牛奶燕麦_prompt.md
+  s_09e8f6e3e6bde9::t_0039db977dcacc 1-32
+dishes/breakfast/手抓饼/手抓饼_prompt.md
+  s_09e8f6e3e6bde9::t_5e78b3fe26e6fb 1-32
+dishes/staple/披萨饼皮/披萨饼皮_prompt.md
+  s_09e8f6e3e6bde9::t_426ffc8f5cc69d 1-97
+dishes/breakfast/溏心蛋/溏心蛋_prompt.md
+  s_09e8f6e3e6bde9::t_a8e612b1e507b6 1-31
+dishes/breakfast/完美水煮蛋/完美水煮蛋_prompt.md
+  s_09e8f6e3e6bde9::t_aed8fa2e8bb346 1-32
+dishes/breakfast/美式炒蛋/美式炒蛋_prompt.md
+  s_09e8f6e3e6bde9::t_8ceef5c209b15c 1-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "915d4d732b5aae609e51fe5e18b33d650937c965",
+  "prompts": {},
+  "sessions": {
+    "s_04b00db7cdb6fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f097f-b4f4-7102-a001-bc5a6f70836f",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_09e8f6e3e6bde9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f0c27-1797-7702-8fb0-dcae2bd64fce",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    }
+  }
+}
