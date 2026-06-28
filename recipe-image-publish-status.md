@@ -36,9 +36,9 @@
 | 水产 | 小龙虾 | dishes/aquatic/小龙虾 | 生成成功 | 已生成菜单式菜谱图 | dishes/aquatic/小龙虾/小龙虾_recipe.png | 2026-06-27 19:17:43 +0800 | 空 |  |  |  |
 | 水产 | 阳朔啤酒鱼 | dishes/aquatic/阳朔啤酒鱼 | 生成成功 | 已生成菜单式菜谱图 | dishes/aquatic/阳朔啤酒鱼/阳朔啤酒鱼_recipe.png | 2026-06-27 19:20:08 +0800 | 空 |  |  |  |
 | 水产 | 油焖大虾 | dishes/aquatic/油焖大虾 | 生成成功 | 已生成菜单式菜谱图 | dishes/aquatic/油焖大虾/油焖大虾_recipe.png | 2026-06-27 19:22:45 +0800 | 空 |  |  |  |
-| 早餐 | 茶叶蛋 | dishes/breakfast/茶叶蛋 | 空 |  |  |  | 空 |  |  |  |
-| 早餐 | 蛋煎糍粑 | dishes/breakfast/蛋煎糍粑 | 空 |  |  |  | 空 |  |  |  |
-| 早餐 | 桂圆红枣粥 | dishes/breakfast/桂圆红枣粥 | 空 |  |  |  | 空 |  |  |  |
+| 早餐 | 茶叶蛋 | dishes/breakfast/茶叶蛋 | 生成成功 | 已生成菜单式菜谱图（含小样水印） | dishes/breakfast/茶叶蛋/茶叶蛋_recipe.png | 2026-06-27 22:43:05 +0800 | 空 |  |  |  |
+| 早餐 | 蛋煎糍粑 | dishes/breakfast/蛋煎糍粑 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/breakfast/蛋煎糍粑/蛋煎糍粑_recipe.png | 2026-06-27 22:49:52 +0800 | 发布成功 | 已发布到小红书 | {"ok":true,"schema_version":"1","data":{"score":10,"id":"6a4070f1000000001101760e"}} | 2026-06-28 08:55:39 +0800 |
+| 早餐 | 桂圆红枣粥 | dishes/breakfast/桂圆红枣粥 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/breakfast/桂圆红枣粥/桂圆红枣粥_recipe.png | 2026-06-27 22:56:34 +0800 | 空 |  |  |  |
 | 早餐 | 韩国麻药鸡蛋 | dishes/breakfast/韩国麻药鸡蛋 | 空 |  |  |  | 空 |  |  |  |
 | 早餐 | 鸡蛋三明治 | dishes/breakfast/鸡蛋三明治 | 空 |  |  |  | 空 |  |  |  |
 | 早餐 | 煎饺 | dishes/breakfast/煎饺 | 空 |  |  |  | 空 |  |  |  |
@@ -119,7 +119,7 @@
 | 荤菜 | 豉汁蒸白鱔 | dishes/meat_dish/豉汁蒸白鱔 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 带把肘子 | dishes/meat_dish/带把肘子 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 冬瓜酿肉 | dishes/meat_dish/冬瓜酿肉 | 生成成功 | 已生成菜单式菜谱图 | dishes/meat_dish/冬瓜酿肉/冬瓜酿肉_recipe.png | 2026-06-27 21:23:58 +0800 | 空 |  |  |  |
-| 荤菜 | 豆豉鲮鱼油麦菜 | dishes/meat_dish/豆豉鲮鱼油麦菜 | 空 |  |  |  | 空 |  |  |  |
+| 荤菜 | 豆豉鲮鱼油麦菜 | dishes/meat_dish/豆豉鲮鱼油麦菜 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/meat_dish/豆豉鲮鱼油麦菜/豆豉鲮鱼油麦菜_recipe.png | 2026-06-28 07:24:33 +0800 | 空 |  |  |  |
 | 荤菜 | 番茄红酱 | dishes/meat_dish/番茄红酱 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 粉蒸肉 | dishes/meat_dish/粉蒸肉 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 腐乳肉 | dishes/meat_dish/腐乳肉 | 空 |  |  |  | 空 |  |  |  |
@@ -130,7 +130,7 @@
 | 荤菜 | 贵州辣子鸡 | dishes/meat_dish/贵州辣子鸡 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 桂林十八酿 | dishes/meat_dish/桂林十八酿 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 荷兰豆炒腊肠 | dishes/meat_dish/荷兰豆炒腊肠 | 空 |  |  |  | 空 |  |  |  |
-| 荤菜 | 黑椒牛柳 | dishes/meat_dish/黑椒牛柳 | 空 |  |  |  | 空 |  |  |  |
+| 荤菜 | 黑椒牛柳 | dishes/meat_dish/黑椒牛柳 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/meat_dish/黑椒牛柳/黑椒牛柳_recipe.png | 2026-06-27 23:39:17 +0800 | 空 |  |  |  |
 | 荤菜 | 红烧鸡翅 | dishes/meat_dish/红烧鸡翅 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 简易红烧肉 | dishes/meat_dish/红烧肉/简易红烧肉 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 南派红烧肉 | dishes/meat_dish/红烧肉/南派红烧肉 | 生成成功 | 已生成菜单式菜谱图 | dishes/meat_dish/红烧肉/南派红烧肉/南派红烧肉_recipe.png | 2026-06-27 21:22:07 +0800 | 空 |  |  |  |
@@ -140,10 +140,10 @@
 | 荤菜 | 黄瓜炒肉 | dishes/meat_dish/黄瓜炒肉 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 黄焖鸡 | dishes/meat_dish/黄焖鸡 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 黄油鸡 | dishes/meat_dish/黄油鸡 | 空 |  |  |  | 空 |  |  |  |
-| 荤菜 | 徽派红烧肉 | dishes/meat_dish/徽派红烧肉 | 空 |  |  |  | 空 |  |  |  |
+| 荤菜 | 徽派红烧肉 | dishes/meat_dish/徽派红烧肉 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/meat_dish/徽派红烧肉/徽派红烧肉_recipe.png | 2026-06-28 00:16:52 +0800 | 空 |  |  |  |
 | 荤菜 | 回锅肉 | dishes/meat_dish/回锅肉 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 尖椒炒牛肉 | dishes/meat_dish/尖椒炒牛肉 | 空 |  |  |  | 空 |  |  |  |
-| 荤菜 | 尖叫牛蛙 | dishes/meat_dish/尖叫牛蛙 | 空 |  |  |  | 空 |  |  |  |
+| 荤菜 | 尖叫牛蛙 | dishes/meat_dish/尖叫牛蛙 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/meat_dish/尖叫牛蛙/尖叫牛蛙_recipe.png | 2026-06-28 08:31:56 +0800 | 空 |  |  |  |
 | 荤菜 | 煎烤羊排 | dishes/meat_dish/煎烤羊排 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 姜炒鸡 | dishes/meat_dish/姜炒鸡 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 姜葱捞鸡 | dishes/meat_dish/姜葱捞鸡 | 空 |  |  |  | 空 |  |  |  |
@@ -154,11 +154,11 @@
 | 荤菜 | 芥末罗氏虾 | dishes/meat_dish/芥末罗氏虾 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 咖喱肥牛 | dishes/meat_dish/咖喱肥牛 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 烤鸡翅 | dishes/meat_dish/烤鸡翅 | 空 |  |  |  | 空 |  |  |  |
-| 荤菜 | 可乐鸡翅 | dishes/meat_dish/可乐鸡翅 | 空 |  |  |  | 空 |  |  |  |
+| 荤菜 | 可乐鸡翅 | dishes/meat_dish/可乐鸡翅 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/meat_dish/可乐鸡翅/可乐鸡翅_recipe.png | 2026-06-28 09:08:54 +0800 | 空 |  |  |  |
 | 荤菜 | 空气炸锅脆皮现腌炸鸡 | dishes/meat_dish/空气炸锅脆皮现腌炸鸡 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 口水鸡 | dishes/meat_dish/口水鸡 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 辣椒炒肉 | dishes/meat_dish/辣椒炒肉 | 空 |  |  |  | 空 |  |  |  |
-| 荤菜 | 老妈蹄花 | dishes/meat_dish/老妈蹄花 | 空 |  |  |  | 空 |  |  |  |
+| 荤菜 | 老妈蹄花 | dishes/meat_dish/老妈蹄花 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/meat_dish/老妈蹄花/老妈蹄花_recipe.png | 2026-06-28 07:56:22 +0800 | 空 |  |  |  |
 | 荤菜 | 老式锅包肉 | dishes/meat_dish/老式锅包肉 | 生成成功 | 已生成菜单式菜谱图 | dishes/meat_dish/老式锅包肉/老式锅包肉_recipe.png | 2026-06-27 21:22:44 +0800 | 空 |  |  |  |
 | 荤菜 | 冷吃兔 | dishes/meat_dish/冷吃兔 | 生成成功 | 已生成菜单式菜谱图 | dishes/meat_dish/冷吃兔/冷吃兔_recipe.png | 2026-06-27 20:27:58 +0800 | 空 |  |  |  |
 | 荤菜 | 荔枝肉 | dishes/meat_dish/荔枝肉 | 空 |  |  |  | 空 |  |  |  |
@@ -169,10 +169,10 @@
 | 荤菜 | 麻婆豆腐 | dishes/meat_dish/麻婆豆腐 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 蚂蚁上树 | dishes/meat_dish/蚂蚁上树 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 梅菜扣肉 | dishes/meat_dish/梅菜扣肉 | 空 |  |  |  | 空 |  |  |  |
-| 荤菜 | 奶酪培根通心粉 | dishes/meat_dish/奶酪培根通心粉 | 空 |  |  |  | 空 |  |  |  |
+| 荤菜 | 奶酪培根通心粉 | dishes/meat_dish/奶酪培根通心粉 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/meat_dish/奶酪培根通心粉/奶酪培根通心粉_recipe.png | 2026-06-27 23:04:53 +0800 | 空 |  |  |  |
 | 荤菜 | 牛排 | dishes/meat_dish/牛排 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 农家一碗香 | dishes/meat_dish/农家一碗香 | 空 |  |  |  | 空 |  |  |  |
-| 荤菜 | 啤酒鸭 | dishes/meat_dish/啤酒鸭 | 空 |  |  |  | 空 |  |  |  |
+| 荤菜 | 啤酒鸭 | dishes/meat_dish/啤酒鸭 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/meat_dish/啤酒鸭/啤酒鸭_recipe.png | 2026-06-28 01:11:41 +0800 | 空 |  |  |  |
 | 荤菜 | 黔式腊肠娃娃菜 | dishes/meat_dish/黔式腊肠娃娃菜 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 青椒酿 | dishes/meat_dish/青椒酿 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 青椒土豆炒肉 | dishes/meat_dish/青椒土豆炒肉 | 空 |  |  |  | 空 |  |  |  |
@@ -183,13 +183,13 @@
 | 荤菜 | 商芝肉 | dishes/meat_dish/商芝肉 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 瘦肉土豆片 | dishes/meat_dish/瘦肉土豆片 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 水煮牛肉 | dishes/meat_dish/水煮牛肉 | 空 |  |  |  | 空 |  |  |  |
-| 荤菜 | 水煮肉片 | dishes/meat_dish/水煮肉片 | 空 |  |  |  | 空 |  |  |  |
+| 荤菜 | 水煮肉片 | dishes/meat_dish/水煮肉片 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/meat_dish/水煮肉片/水煮肉片_recipe.png | 2026-06-28 01:32:21 +0800 | 空 |  |  |  |
 | 荤菜 | 蒜苔炒肉末 | dishes/meat_dish/蒜苔炒肉末 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 台式卤肉饭 | dishes/meat_dish/台式卤肉饭 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 糖醋里脊 | dishes/meat_dish/糖醋里脊 | 生成成功 | 已生成菜单式菜谱图 | dishes/meat_dish/糖醋里脊/糖醋里脊_recipe.png | 2026-06-27 21:25:48 +0800 | 空 |  |  |  |
 | 荤菜 | 糖醋排骨 | dishes/meat_dish/糖醋排骨 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 田螺酿 | dishes/meat_dish/田螺酿 | 空 |  |  |  | 空 |  |  |  |
-| 荤菜 | 甜辣烤全翅 | dishes/meat_dish/甜辣烤全翅 | 空 |  |  |  | 空 |  |  |  |
+| 荤菜 | 甜辣烤全翅 | dishes/meat_dish/甜辣烤全翅 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/meat_dish/甜辣烤全翅/甜辣烤全翅_recipe.png | 2026-06-27 23:50:34 +0800 | 空 |  |  |  |
 | 荤菜 | 土豆炖排骨 | dishes/meat_dish/土豆炖排骨 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 无骨鸡爪 | dishes/meat_dish/无骨鸡爪 | 空 |  |  |  | 空 |  |  |  |
 | 荤菜 | 西红柿牛腩 | dishes/meat_dish/西红柿牛腩 | 空 |  |  |  | 空 |  |  |  |
@@ -235,7 +235,7 @@
 | 汤羹 | 番茄牛肉蛋花汤 | dishes/soup/番茄牛肉蛋花汤 | 空 |  |  |  | 空 |  |  |  |
 | 汤羹 | 勾芡香菇汤 | dishes/soup/勾芡香菇汤 | 空 |  |  |  | 空 |  |  |  |
 | 汤羹 | 黄瓜皮蛋汤 | dishes/soup/黄瓜皮蛋汤 | 生成成功 | 已生成菜单式菜谱图 | dishes/soup/黄瓜皮蛋汤/黄瓜皮蛋汤_recipe.png | 2026-06-27 20:21:29 +0800 | 空 |  |  |  |
-| 汤羹 | 金针菇汤 | dishes/soup/金针菇汤 | 空 |  |  |  | 空 |  |  |  |
+| 汤羹 | 金针菇汤 | dishes/soup/金针菇汤 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/soup/金针菇汤/金针菇汤_recipe.png | 2026-06-27 23:28:14 +0800 | 空 |  |  |  |
 | 汤羹 | 菌菇炖乳鸽 | dishes/soup/菌菇炖乳鸽 | 空 |  |  |  | 空 |  |  |  |
 | 汤羹 | 腊八粥 | dishes/soup/腊八粥 | 生成成功 | 已生成菜单式菜谱图 | dishes/soup/腊八粥/腊八粥_recipe.png | 2026-06-27 21:30:20 +0800 | 空 |  |  |  |
 | 汤羹 | 罗宋汤 | dishes/soup/罗宋汤 | 空 |  |  |  | 空 |  |  |  |
@@ -245,7 +245,7 @@
 | 汤羹 | 排骨山药玉米汤 | dishes/soup/排骨山药玉米汤 | 空 |  |  |  | 空 |  |  |  |
 | 汤羹 | 皮蛋瘦肉粥 | dishes/soup/皮蛋瘦肉粥 | 空 |  |  |  | 空 |  |  |  |
 | 汤羹 | 生汆丸子汤 | dishes/soup/生汆丸子汤 | 空 |  |  |  | 空 |  |  |  |
-| 汤羹 | 西红柿鸡蛋汤 | dishes/soup/西红柿鸡蛋汤 | 空 |  |  |  | 空 |  |  |  |
+| 汤羹 | 西红柿鸡蛋汤 | dishes/soup/西红柿鸡蛋汤 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/soup/西红柿鸡蛋汤/西红柿鸡蛋汤_recipe.png | 2026-06-27 23:11:50 +0800 | 空 |  |  |  |
 | 汤羹 | 小米粥 | dishes/soup/小米粥 | 空 |  |  |  | 空 |  |  |  |
 | 汤羹 | 羊肉汤 | dishes/soup/羊肉汤 | 生成成功 | 已生成菜单式菜谱图 | dishes/soup/羊肉汤/羊肉汤_recipe.png | 2026-06-27 21:28:14 +0800 | 空 |  |  |  |
 | 汤羹 | 银耳莲子粥 | dishes/soup/银耳莲子粥 | 生成成功 | 已生成菜单式菜谱图 | dishes/soup/银耳莲子粥/银耳莲子粥_recipe.png | 2026-06-27 21:34:21 +0800 | 空 |  |  |  |
@@ -257,12 +257,12 @@
 | 主食 | 炒凉粉 | dishes/staple/炒凉粉 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 炒馍 | dishes/staple/炒馍 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 炒年糕 | dishes/staple/炒年糕 | 空 |  |  |  | 空 |  |  |  |
-| 主食 | 炒意大利面 | dishes/staple/炒意大利面 | 空 |  |  |  | 空 |  |  |  |
+| 主食 | 炒意大利面 | dishes/staple/炒意大利面 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/staple/炒意大利面/炒意大利面_recipe.png | 2026-06-28 00:52:32 +0800 | 空 |  |  |  |
 | 主食 | 葱油拌面 | dishes/staple/葱油拌面 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 蛋包饭 | dishes/staple/蛋包饭 | 空 |  |  |  | 空 |  |  |  |
-| 主食 | 蛋炒饭 | dishes/staple/蛋炒饭 | 生成成功 | 已生成菜单式菜谱图 | dishes/staple/蛋炒饭/蛋炒饭_recipe.png | 2026-06-27 20:10:12 +0800 | 空 |  |  |  |
+| 主食 | 蛋炒饭 | dishes/staple/蛋炒饭 | 生成成功 | 已生成菜单式菜谱图 | dishes/staple/蛋炒饭/蛋炒饭_recipe.png | 2026-06-27 20:10:12 +0800 | 发布成功 | 已发布到小红书 | {"ok":true,"schema_version":"1","data":{"id":"6a4075980000000006020632","score":10}} | 2026-06-28 09:15:21 +0800 |
 | 主食 | 电饭煲三文鱼炊饭 | dishes/staple/电饭煲三文鱼炊饭 | 空 |  |  |  | 空 |  |  |  |
-| 主食 | 豆角焖面 | dishes/staple/豆角焖面 | 空 |  |  |  | 空 |  |  |  |
+| 主食 | 豆角焖面 | dishes/staple/豆角焖面 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/staple/豆角焖面/豆角焖面_recipe.png | 2026-06-28 00:33:15 +0800 | 空 |  |  |  |
 | 主食 | 韩式拌饭 | dishes/staple/韩式拌饭 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 河南蒸面条 | dishes/staple/河南蒸面条 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 红芸豆拌饭 | dishes/staple/红芸豆拌饭 | 空 |  |  |  | 空 |  |  |  |
@@ -291,7 +291,7 @@
 | 主食 | 日式咖喱饭 | dishes/staple/日式咖喱饭 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 肉蛋盖饭 | dishes/staple/肉蛋盖饭 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 陕西油泼面 | dishes/staple/陕西油泼面 | 空 |  |  |  | 空 |  |  |  |
-| 主食 | 芝麻烧饼 | dishes/staple/烧饼/芝麻烧饼 | 空 |  |  |  | 空 |  |  |  |
+| 主食 | 芝麻烧饼 | dishes/staple/烧饼/芝麻烧饼 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/staple/烧饼/芝麻烧饼/芝麻烧饼_recipe.png | 2026-06-28 02:24:11 +0800 | 空 |  |  |  |
 | 主食 | 手工水饺 | dishes/staple/手工水饺 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 酸辣蕨根粉 | dishes/staple/酸辣蕨根粉 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 汤面 | dishes/staple/汤面 | 空 |  |  |  | 空 |  |  |  |
@@ -306,7 +306,7 @@
 | 主食 | 鹰嘴豆炸饼 | dishes/staple/鹰嘴豆炸饼 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 炸酱面 | dishes/staple/炸酱面 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 照烧鸡腿饭 | dishes/staple/照烧鸡腿饭 | 空 |  |  |  | 空 |  |  |  |
-| 主食 | 蒸卤面 | dishes/staple/蒸卤面 | 空 |  |  |  | 空 |  |  |  |
+| 主食 | 蒸卤面 | dishes/staple/蒸卤面 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/staple/蒸卤面/蒸卤面_recipe.png | 2026-06-28 09:43:22 +0800 | 空 |  |  |  |
 | 主食 | 中式馅饼 | dishes/staple/中式馅饼 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 猪油拌饭 | dishes/staple/猪油拌饭 | 空 |  |  |  | 空 |  |  |  |
 | 主食 | 煮泡面加蛋 | dishes/staple/煮泡面加蛋 | 空 |  |  |  | 空 |  |  |  |
@@ -340,10 +340,10 @@
 | 素菜 | 烤茄子 | dishes/vegetable_dish/烤茄子 | 空 |  |  |  | 空 |  |  |  |
 | 素菜 | 榄菜肉末四季豆 | dishes/vegetable_dish/榄菜肉末四季豆 | 空 |  |  |  | 空 |  |  |  |
 | 素菜 | 雷椒皮蛋 | dishes/vegetable_dish/雷椒皮蛋 | 空 |  |  |  | 空 |  |  |  |
-| 素菜 | 凉拌豆腐 | dishes/vegetable_dish/凉拌豆腐 | 空 |  |  |  | 空 |  |  |  |
+| 素菜 | 凉拌豆腐 | dishes/vegetable_dish/凉拌豆腐 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/vegetable_dish/凉拌豆腐/凉拌豆腐_recipe.png | 2026-06-27 23:19:27 +0800 | 空 |  |  |  |
 | 素菜 | 凉拌黄瓜 | dishes/vegetable_dish/凉拌黄瓜 | 空 |  |  |  | 空 |  |  |  |
 | 素菜 | 凉拌金针菇 | dishes/vegetable_dish/凉拌金针菇 | 空 |  |  |  | 空 |  |  |  |
-| 素菜 | 凉拌木耳 | dishes/vegetable_dish/凉拌木耳 | 空 |  |  |  | 空 |  |  |  |
+| 素菜 | 凉拌木耳 | dishes/vegetable_dish/凉拌木耳 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/vegetable_dish/凉拌木耳/凉拌木耳_recipe.png | 2026-06-28 00:03:15 +0800 | 空 |  |  |  |
 | 素菜 | 凉拌莴笋 | dishes/vegetable_dish/凉拌莴笋 | 空 |  |  |  | 空 |  |  |  |
 | 素菜 | 凉拌油麦菜 | dishes/vegetable_dish/凉拌油麦菜 | 生成成功 | 已生成菜单式菜谱图 | dishes/vegetable_dish/凉拌油麦菜/凉拌油麦菜_recipe.png | 2026-06-27 21:12:52 +0800 | 空 |  |  |  |
 | 素菜 | 皮蛋豆腐 | dishes/vegetable_dish/皮蛋豆腐 | 空 |  |  |  | 空 |  |  |  |
@@ -360,8 +360,9 @@
 | 素菜 | 素炒豆角 | dishes/vegetable_dish/素炒豆角 | 空 |  |  |  | 空 |  |  |  |
 | 素菜 | 酸辣土豆丝 | dishes/vegetable_dish/酸辣土豆丝 | 空 |  |  |  | 空 |  |  |  |
 | 素菜 | 蒜蓉炒芹菜 | dishes/vegetable_dish/蒜蓉炒芹菜 | 空 |  |  |  | 空 |  |  |  |
+| 素菜 | 蒜蓉炒菜心 | dishes/vegetable_dish/蒜蓉炒菜心 | 生成成功 | 已生成菜单式菜谱图 | dishes/vegetable_dish/蒜蓉炒菜心/蒜蓉炒菜心_recipe.png | 2026-06-28 09:29:48 +0800 | 发布成功 | 已发布到小红书 | {"ok":true,"schema_version":"1","data":{"score":10,"id":"6a407a0d000000001603d096"}} | 2026-06-28 09:34:30 +0800 |
 | 素菜 | 蒜蓉空心菜 | dishes/vegetable_dish/蒜蓉空心菜 | 空 |  |  |  | 空 |  |  |  |
-| 素菜 | 蒜蓉西兰花 | dishes/vegetable_dish/蒜蓉西兰花 | 空 |  |  |  | 空 |  |  |  |
+| 素菜 | 蒜蓉西兰花 | dishes/vegetable_dish/蒜蓉西兰花 | 生成成功 | 已生成菜单式菜谱图（含小样红印章） | dishes/vegetable_dish/蒜蓉西兰花/蒜蓉西兰花_recipe.png | 2026-06-28 01:58:38 +0800 | 空 |  |  |  |
 | 素菜 | 糖拌西红柿 | dishes/vegetable_dish/糖拌西红柿 | 空 |  |  |  | 空 |  |  |  |
 | 素菜 | 莴笋叶煎饼 | dishes/vegetable_dish/莴笋叶煎饼 | 空 |  |  |  | 空 |  |  |  |
 | 素菜 | 西红柿炒鸡蛋 | dishes/vegetable_dish/西红柿炒鸡蛋 | 空 |  |  |  | 空 |  |  |  |

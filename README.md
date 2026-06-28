@@ -104,6 +104,7 @@ docker run -d -p 5000:5000 aiursoft/howtocookviewer
 - [松仁玉米](dishes/vegetable_dish/松仁玉米/松仁玉米.md)
 - [素炒豆角](dishes/vegetable_dish/素炒豆角/素炒豆角.md)
 - [酸辣土豆丝](dishes/vegetable_dish/酸辣土豆丝/酸辣土豆丝.md)
+- [蒜蓉炒菜心](dishes/vegetable_dish/蒜蓉炒菜心/蒜蓉炒菜心.md)
 - [蒜蓉炒芹菜](dishes/vegetable_dish/蒜蓉炒芹菜/蒜蓉炒芹菜.md)
 - [蒜蓉空心菜](dishes/vegetable_dish/蒜蓉空心菜/蒜蓉空心菜.md)
 - [蒜蓉西兰花](dishes/vegetable_dish/蒜蓉西兰花/蒜蓉西兰花.md)
