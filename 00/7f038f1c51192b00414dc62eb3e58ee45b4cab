@@ -1,0 +1,121 @@
+dishes/vegetable_dish/炒青菜/炒青菜_prompt.md
+  s_c13cdc816eab56::t_1205b7e01dc72f 1-97
+dishes/dessert/烤箱版巴斯克芝士蛋糕/烤箱版巴斯克芝士蛋糕_prompt.md
+  s_c13cdc816eab56::t_2d72f013d9e8de 1-105
+dishes/condiment/炸串酱料/炸串酱料_prompt.md
+  s_c13cdc816eab56::t_3fedcfbbbf1cd4 1-105
+dishes/meat_dish/西红柿土豆炖牛肉/西红柿土豆炖牛肉_prompt.md
+  s_c13cdc816eab56::t_16d0324fd2fc5f 1-112
+dishes/meat_dish/酱牛肉/酱牛肉_prompt.md
+  s_c13cdc816eab56::t_67d77c7da2a0ba 1-124
+dishes/staple/微波炉腊肠煲仔饭/微波炉腊肠煲仔饭_prompt.md
+  s_c13cdc816eab56::t_67cf06ec075e97 1-110
+dishes/meat_dish/小炒肉/小炒肉_prompt.md
+  s_c13cdc816eab56::t_42a00d3ffb6021 1-116
+dishes/vegetable_dish/榄菜肉末四季豆/榄菜肉末四季豆_prompt.md
+  s_c13cdc816eab56::t_8adcffb008a6e8 1-101
+dishes/drink/酸梅汤/酸梅汤_prompt.md
+  s_c13cdc816eab56::t_4ee6c9ee0bd525 1-115
+dishes/meat_dish/干煸仔鸡/干煸仔鸡_prompt.md
+  s_c13cdc816eab56::t_366f8f0ddca683 1-121
+dishes/vegetable_dish/皮蛋豆腐/皮蛋豆腐_prompt.md
+  s_c13cdc816eab56::t_ebfb9a1ebcaaaf 1-109
+dishes/drink/奇异果菠菜特调/奇异果菠菜特调_prompt.md
+  s_c13cdc816eab56::t_8c11c59a6b4459 1-112
+dishes/vegetable_dish/话梅煮毛豆/话梅煮毛豆_prompt.md
+  s_c13cdc816eab56::t_103bacd4290735 1-81
+dishes/meat_dish/宫保鸡丁/宫保鸡丁_prompt.md
+  s_c13cdc816eab56::t_0a0e599e29e6eb 1-125
+dishes/semi-finished/空气炸锅羊排/空气炸锅羊排_prompt.md
+  s_c13cdc816eab56::t_d46df468fc294f 1-97
+dishes/meat_dish/茭白炒肉/茭白炒肉_prompt.md
+  s_c13cdc816eab56::t_925b915256f581 1-115
+dishes/drink/泰国手标红茶/泰国手标红茶_prompt.md
+  s_c13cdc816eab56::t_2e32529b10e005 1-109
+recipe-image-publish-status.md
+  s_c13cdc816eab56::t_2b82ff6b677f6b 108
+  s_c13cdc816eab56::t_164a6ceca0ee2a 298
+  s_a1ece65d71471b::t_9ab04cfe1e0d64 121,240,348
+  s_c13cdc816eab56::t_4b5bc69073855f 167
+  s_c13cdc816eab56::t_31c5157f8d6f2d 319
+  s_c13cdc816eab56::t_3a7d7b07d16cdc 127
+  s_c13cdc816eab56::t_12139333586dc5 341
+  s_c13cdc816eab56::t_d6a039e9a194ef 109
+  s_c13cdc816eab56::t_467e15d60b0930 126
+  s_ff4c16e7482672::t_c48a6894528842 122,237,346
+  s_13f1717c7098a5::t_3ae179f0aa3505 133,250,339
+  s_c13cdc816eab56::t_51c340edc1c6c3 349
+  s_c13cdc816eab56::t_751ea9e24d665f 105
+  s_c13cdc816eab56::t_cdffcc940eadd5 225
+  s_c13cdc816eab56::t_a094a0b0920dbf 71
+  s_c13cdc816eab56::t_aae97c24051588 209
+  s_c13cdc816eab56::t_e34c3c28d3c66b 81
+  s_c13cdc816eab56::t_e97dc2b0032588 85
+  s_c13cdc816eab56::t_0306f761e2d9a9 150
+  s_edd668a73e3e4e::t_5513b82ae252d3 196,254,329
+  s_e95a17ae4ad359::t_c081226c36fa01 214,251,365
+  s_c13cdc816eab56::t_a10d816928d004 206
+  s_c13cdc816eab56::t_a3eaa54fe8f8e4 152
+dishes/meat_dish/萝卜炖羊排/萝卜炖羊排_prompt.md
+  s_c13cdc816eab56::t_e86527d8403500 1-117
+dishes/dessert/酸奶意式奶冻/酸奶意式奶冻_prompt.md
+  s_c13cdc816eab56::t_948b02410aeaf8 1-103
+dishes/meat_dish/新疆大盘鸡/新疆大盘鸡_prompt.md
+  s_c13cdc816eab56::t_d0e798ed114e83 1-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "007f038f1c51192b00414dc62eb3e58ee45b4cab",
+  "prompts": {},
+  "sessions": {
+    "s_13f1717c7098a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f16be-4674-72a1-b20e-5126a3a5c466",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_a1ece65d71471b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f1340-ece2-7f03-a0eb-68ecb20914ad",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_c13cdc816eab56": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f13be-752e-7d13-8dd3-77f83ef1acfa",
+        "model": "gpt-5.5"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_e95a17ae4ad359": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f1119-cc9d-7be2-aa42-f526fee70510",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_edd668a73e3e4e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f1868-147e-7d42-9248-43e05291fed4",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_ff4c16e7482672": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f0c80-7f67-7852-9740-5f7ccdbe238f",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    }
+  }
+}
