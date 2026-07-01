@@ -1,0 +1,70 @@
+dishes/dessert/奥利奥冰淇淋/奥利奥冰淇淋_prompt.md
+  s_b085363f37b123::t_5b1eca406830bd 1-15
+dishes/semi-finished/懒人蛋挞/懒人蛋挞_prompt.md
+  s_b085363f37b123::t_5b1eca406830bd 1-13
+dishes/vegetable_dish/清炒花菜/清炒花菜_prompt.md
+  s_b085363f37b123::t_5b1eca406830bd 1-14
+dishes/meat_dish/小炒鸡肝/小炒鸡肝_prompt.md
+  s_b085363f37b123::t_5b1eca406830bd 1-14
+dishes/drink/B52轰炸机/B52轰炸机_prompt.md
+  s_b085363f37b123::t_5b1eca406830bd 1-14
+dishes/staple/印度烤饼/印度烤饼_prompt.md
+  s_b085363f37b123::t_5b1eca406830bd 1-15
+dishes/meat_dish/豉汁蒸白鱔/豉汁蒸白鱔_prompt.md
+  s_b085363f37b123::t_5b1eca406830bd 1-7,9-13
+  s_06bb0c237d51a0::t_04cf724f634db4 8,14-16
+recipe-image-publish-status.md
+  s_b085363f37b123::t_0c457b68dfb2dc 113
+  s_b085363f37b123::t_d605d10d8c84a8 205
+  s_b085363f37b123::t_5e2b4ff968cca0 184
+  s_b085363f37b123::t_3d3185e34bbf45 160
+  s_b085363f37b123::t_a43f11837d7edb 264
+  s_449c3500e352e1::t_7cba8388adace1 27
+  s_b085363f37b123::t_993f011340de94 119
+  s_b085363f37b123::t_a56e22e0f9f227 73
+  s_b085363f37b123::t_073551c376101c 226
+  s_b085363f37b123::t_809f3147a6d7e7 353
+  s_b085363f37b123::t_8d7bf359bc02bb 304
+  s_06bb0c237d51a0::t_2b0f744e433e17 363
+  s_449c3500e352e1::t_b1237931fc69af 189,243,319
+dishes/vegetable_dish/蒜蓉炒菜心/蒜蓉炒菜心_prompt.md
+  s_06bb0c237d51a0::t_75a3274a9edce9 13,25,27-28,30,32,34-35,40
+dishes/meat_dish/瘦肉土豆片/瘦肉土豆片_prompt.md
+  s_b085363f37b123::t_5b1eca406830bd 1-14
+dishes/staple/电饭煲三文鱼炊饭/电饭煲三文鱼炊饭_prompt.md
+  s_b085363f37b123::t_5b1eca406830bd 1-14
+dishes/meat_dish/辣椒炒肉/辣椒炒肉_prompt.md
+  s_b085363f37b123::t_5b1eca406830bd 1-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.5",
+  "base_commit_sha": "e819c871f899ca9a68b39b388e39664238ad8fff",
+  "prompts": {},
+  "sessions": {
+    "s_06bb0c237d51a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f1c43-f3a5-7a71-9208-d7c496eb433e",
+        "model": "gpt-5.5"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_449c3500e352e1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f1be6-b5de-7c51-9937-0e22b9f414b4",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_b085363f37b123": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f18c4-42a4-7713-9b8c-a1e983bbfcc2",
+        "model": "gpt-5.5"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    }
+  }
+}
