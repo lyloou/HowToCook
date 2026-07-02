@@ -91,9 +91,9 @@ function representativeSteps(steps) {
 
 function inferPalette(name, ingredients) {
   const joined = `${name} ${ingredients.join(' ')}`;
-  if (/虾|蟹|鱼|蛏|蚝|鳝|海参/.test(joined)) return '海鲜暖橙、葱姜青绿、米白、酱汁琥珀色';
-  if (/牛|羊|猪|鸡|鸭|排骨|肉/.test(joined)) return '酱汁红棕、肉香焦褐、葱姜青绿、米白';
+  if (/虾|蟹|鱼|蛏|生蚝|鳝|海参/.test(joined)) return '海鲜暖橙、葱姜青绿、米白、酱汁琥珀色';
   if (/豆腐|蛋/.test(joined)) return '蛋黄金、豆腐米白、葱绿、浅酱色';
+  if (/牛|羊|猪|鸡|鸭|排骨|肉/.test(joined)) return '酱汁红棕、肉香焦褐、葱姜青绿、米白';
   if (/青菜|菜心|西兰花|黄瓜|芹菜|生菜/.test(joined)) return '蔬菜青绿、蒜香米白、浅金、淡酱色';
   return '食材自然色、米白纸色、温暖浅金、葱姜青绿';
 }
@@ -112,7 +112,7 @@ function buildPrompt(selection) {
   const time = intro.match(/约需\s*([^，。]+)|大约\s*([^，。]+)|预计\s*([^，。]+)/)?.slice(1).find(Boolean) || '按菜谱时间';
   const subtitle = `${time} 家常菜单式步骤图`;
   const ingredientLine = ingredients.length ? ingredients.join('、') : tools.join('、');
-  const prompt = `生成一张竖版 3:4 的“菜单式菜谱步骤图”，适合小红书/公众号/食谱书页使用。整体是一张围绕“${title}”的清晰中文菜谱图，信息清楚，用户看图就能跟着做。\n\n画面布局：\n\n1. 顶部：大标题“${title}”，副标题“${subtitle}”，旁边用小标签展示“难度 ${difficulty || '按菜谱'} / ${time} / ${calories || '热量见菜谱'}”。\n2. 标题下方或顶部右侧：食材工具清单，配小图标，包含“${ingredientLine}”。\n3. 主体：${finalSteps.length} 个连续编号步骤卡片，每个步骤是“编号 + 小插图 + 10-15 字中文说明”：\n${finalSteps.map((item, index) => `   - ${index + 1} ${item}`).join('\n')}\n4. 底部：成品图区域，画出一份完成的“${title}”，突出主要食材、自然光泽和家常热气。\n\n视觉风格：手绘水彩 + 精致中式菜单排版 + 轻微米色纸纹背景。色彩以${palette}为主。图中中文必须清晰、端正、少字、不拥挤。每个步骤插图必须和说明一致，步骤编号连续明显。食材列表与步骤呼应，成品图诱人但不压过步骤。\n\n避免：不要画错主食材。不要加入菜谱中没有的核心食材。不要出现荧光色或不自然蓝紫色食物。不要让步骤文字超过 15 字。不要漏掉关键烹饪动作。不要加入英文或无关品牌元素。`;
+  const prompt = `生成一张竖版 3:4 的“菜单式菜谱步骤图”，适合小红书/公众号/食谱书页使用。整体是一张围绕“${title}”的清晰中文菜谱图，信息清楚，用户看图就能跟着做。\n\n画面布局：\n\n1. 顶部：大标题“${title}”，副标题“${subtitle}”，旁边用小标签展示“难度 ${difficulty || '按菜谱'} / ${time} / ${calories || '热量见菜谱'}”。\n2. 标题下方或顶部右侧：食材工具清单，配小图标，包含“${ingredientLine}”。\n3. 主体：${finalSteps.length} 个连续编号步骤卡片，每个步骤是“编号 + 小插图 + 10-15 字中文说明”：\n${finalSteps.map((item, index) => `   - ${index + 1} ${item}`).join('\n')}\n4. 底部：成品图区域，画出一份完成的“${title}”，突出主要食材、自然光泽和家常热气。\n5. 在标题区、成品区或右下角加入一个小号红色中式印章，印章文字为“小样”；印章必须小且融入设计，不要遮挡标题、食材清单或步骤文字。\n\n视觉风格：手绘水彩 + 精致中式菜单排版 + 轻微米色纸纹背景。色彩以${palette}为主。图中中文必须清晰、端正、少字、不拥挤。每个步骤插图必须和说明一致，步骤编号连续明显。食材列表与步骤呼应，成品图诱人但不压过步骤。步骤画面必须连续：后一步延续前一步的食材状态、切法、熟度和份量；成品必须像这些步骤累积后的结果，不能退回生食材状态。\n\n避免：不要画错主食材。不要加入菜谱中没有的核心食材。不要出现荧光色或不自然蓝紫色食物。不要让步骤文字超过 15 字。不要漏掉关键烹饪动作。不要加入英文或无关品牌元素。不要使用大面积半透明水印。`;
   const md = `# ${title}菜单式菜谱图 Prompt\n\n## 菜谱事实\n\n- 菜名：${title}\n- 类型：${selection.type}\n- 时间：${time}\n- 难度：${difficulty || '未提取'}\n- 热量：${calories || '未提取'}\n- 主要食材和工具：${ingredientLine}\n- 核心流程：${steps.join('；')}\n\n## 最终出图 Prompt\n\n${prompt}\n`;
   return { prompt, markdown: md };
 }

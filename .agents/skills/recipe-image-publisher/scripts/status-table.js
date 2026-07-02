@@ -94,6 +94,16 @@ function setCell(row, header, value) {
   row.cells[HEADERS.indexOf(header)] = value || '';
 }
 
+function normalizePublishInfo(value) {
+  const text = String(value ?? '').trim();
+  if (!text) return '';
+  try {
+    return JSON.stringify(JSON.parse(text));
+  } catch {
+    return text.replace(/\r?\n+/g, ' ');
+  }
+}
+
 function findRecipeMarkdown(row) {
   const name = cell(row, '名称');
   const dir = cell(row, '目录路径');
@@ -223,7 +233,7 @@ function commandUpdatePublish(args) {
   const row = findUpdateRow(table, args);
   setCell(row, '发布状态', args.status);
   setCell(row, '发布状态描述', args.description);
-  setCell(row, '发布返回信息', args['publish-info']);
+  setCell(row, '发布返回信息', normalizePublishInfo(args['publish-info']));
   setCell(row, '发布时间', args['published-at']);
   writeTable(file, table);
 }

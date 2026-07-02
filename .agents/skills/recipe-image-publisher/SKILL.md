@@ -55,23 +55,70 @@ Before publishing, verify `image_path` exists and is the image you intend to pos
 
 ## Build Xiaohongshu Content
 
-Read the selected recipe Markdown. Create:
+Build content with the shared script, then review it before publishing:
 
-- a concise food-oriented title
-- a body that summarizes ingredients and key steps
-- relevant hashtags
+```bash
+node .agents/skills/recipe-image-publisher/scripts/build-xhs-content.js \
+  --dir "<dir>" \
+  --json
+```
 
-Avoid claiming personal experience beyond the recipe content.
+The script reads the selected recipe Markdown and returns:
+
+- `title`: concise food-oriented title
+- `body`: real multi-line Xiaohongshu body
+- recipe metadata, including `recipe_md` and `image_path`
+
+The body must be a compact restatement of the recipe's original meaning. It should use only information from:
+
+- the opening recipe description
+- `必备原料和工具`
+- `计算`
+- `操作`
+- `附加内容`
+
+Content requirements:
+
+- Keep the language concise, but preserve the useful recipe details: dish description, difficulty/calories when present, ingredients/tools, amounts, key steps, and important notes.
+- Prefer this body structure: dish name, short description, difficulty/calories, ingredients, amounts, numbered steps, tips, hashtags.
+- Compress long step lists by merging nearby low-risk steps only when needed; do not drop timing, heat level, sequence, or seasoning information.
+- Omit repository maintenance text such as Issue/Pull request notes.
+- Avoid claiming personal experience beyond the recipe content.
+- Do not invent ingredients, outcomes, serving sizes, cooking time, flavor claims, or tips not present in the Markdown.
+- Do not publish if the generated body is only a generic sentence or lacks ingredients and steps; inspect the recipe Markdown and rebuild the body first.
+
+For a human-readable preview:
+
+```bash
+node .agents/skills/recipe-image-publisher/scripts/build-xhs-content.js --dir "<dir>"
+```
 
 ## Publish
 
 After authentication succeeds:
 
 ```bash
-xhs post --title "<title>" --body "<body>" --images "<image_path>" --json
+node .agents/skills/recipe-image-publisher/scripts/build-xhs-content.js \
+  --dir "<dir>" \
+  --json > /tmp/xhs-content.json
+
+node -e 'const fs=require("fs"); const data=JSON.parse(fs.readFileSync("/tmp/xhs-content.json","utf8")); fs.writeFileSync("/tmp/xhs-body.txt", data.body);'
+TITLE=$(node -e 'const fs=require("fs"); const data=JSON.parse(fs.readFileSync("/tmp/xhs-content.json","utf8")); process.stdout.write(data.title);')
+
+node .agents/skills/recipe-image-publisher/scripts/publish-recipe.js \
+  --dir "<dir>" \
+  --name "<name>" \
+  --title "$TITLE" \
+  --body-file /tmp/xhs-body.txt \
+  --image "<image_path>"
 ```
 
-Keep the JSON output for the status table.
+Notes:
+
+- Do not pass literal `\n` sequences as a fake newline representation in shell strings. The body must contain real newline characters.
+- Prefer `--body-file` or stdin so multi-line text is preserved exactly.
+- The shared publish script checks authentication, validates the image, calls `xhs post`, and writes compact single-line JSON to the status table.
+- If you must call `xhs post` manually, keep the JSON output and ensure the status table stores it as single-line JSON.
 
 ## Update Publish Status
 
@@ -108,4 +155,5 @@ After a publishing run, verify:
 - `image_path` exists and is a PNG or JPEG image.
 - `recipe-image-publish-status.md` has exactly one updated publish row.
 - Generation columns for that row were not changed.
+- `发布返回信息` is stored as single-line JSON or single-line text without embedded HTML line breaks.
 - `npx markdownlint recipe-image-publish-status.md` passes.
