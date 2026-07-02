@@ -1,0 +1,179 @@
+dishes/meat_dish/腐乳肉/腐乳肉_prompt.md
+  s_f98b2444444b05::t_00f6528bb83b72 1-33
+dishes/dessert/提拉米苏/提拉米苏_prompt.md
+  s_f98b2444444b05::t_f08a211efe8a30 1-33
+dishes/breakfast/意式香肠北非蛋/意式香肠北非蛋_prompt.md
+  s_f98b2444444b05::t_9ede7aa1821fbb 1-33
+dishes/meat_dish/香辣鸡爪煲/香辣鸡爪煲_prompt.md
+  s_f98b2444444b05::t_28fd36403d1838 1-30,32-33
+  s_f98b2444444b05::t_d627507e903b0d 31
+recipe-image-publish-status.md
+  s_f98b2444444b05::t_1cf9fbca859664 208
+  s_f98b2444444b05::t_1607829f78f9fd 299
+  s_f98b2444444b05::t_2f94378e57a9b7 117
+  s_867f9e83a8fd50::t_e35795b685fffc 162,249,349
+  s_f98b2444444b05::t_7efc85ba5a610c 92
+  s_f98b2444444b05::t_86f5cd557f1b80 76
+  s_f98b2444444b05::t_8853b20ab70767 124
+  s_f98b2444444b05::t_4bb9f4dea14f28 187
+  s_f98b2444444b05::t_aec39746d159b1 195
+  s_f98b2444444b05::t_a8c847ec0594ad 61
+  s_f98b2444444b05::t_95d35889f111f5 257
+  s_c1acbe54f42c99::t_bf74405ac6ab1e 161,248,343
+  s_d9b6c7ad8f2a80::t_d5937acadd84a3 152
+  s_f98b2444444b05::t_d5174a848f48ea 154
+  s_f98b2444444b05::t_2678ea64c87687 357
+  s_f98b2444444b05::t_05e0a98b78dcf4 235
+  s_f98b2444444b05::t_dc2938b0fdb247 70
+  s_da9075165cb254::t_c2f887fbf7b66d 186,238,353
+  s_f98b2444444b05::t_12d32c5bbd301a 156
+  s_f98b2444444b05::t_1866495c7a1ce3 359
+  s_f98b2444444b05::t_fc27d5959648a1 317
+  s_f98b2444444b05::t_3176e1bbcb851e 202
+  s_f98b2444444b05::t_4b9e37b7ea04fe 268
+  s_f98b2444444b05::t_270e1fdd3f61b1 330
+  s_f98b2444444b05::t_7f55e8ddbf7d6e 185
+  s_f98b2444444b05::t_4c6116245ee325 107
+  s_06bb0c237d51a0::t_d9678d864cffbf 363
+  s_f98b2444444b05::t_32384cb5602075 169
+  s_d9b6c7ad8f2a80::t_b27ca932b96b33 125,253,371
+  s_f98b2444444b05::t_1262a953e1e5f7 86
+  s_f98b2444444b05::t_b48bf43bde8003 88
+  s_f98b2444444b05::t_a9050cb10e4663 83
+  s_f98b2444444b05::t_bd4bf81a68448b 207
+dishes/meat_dish/西红柿牛腩/西红柿牛腩_prompt.md
+  s_f98b2444444b05::t_3c0feae65df0d9 1-33
+dishes/soup/小米粥/小米粥_prompt.md
+  s_f98b2444444b05::t_aed34f9e247977 1-32
+dishes/meat_dish/小米辣炒肉/小米辣炒肉_prompt.md
+  s_f98b2444444b05::t_d9207622a7b64c 1-31
+.agents/skills/recipe-image-publisher/scripts/publish-recipe.js
+  s_449c3500e352e1::t_f378af6ac78829 1-66,92-184
+  s_d9b6c7ad8f2a80::t_779e3f2ce21567 67-91
+dishes/drink/耙耙柑茶/耙耙柑茶_prompt.md
+  s_f98b2444444b05::t_e5a2af465e3b53 1-29
+dishes/dessert/龟苓膏/龟苓膏_prompt.md
+  s_f98b2444444b05::t_0dbfa8e1b3def4 1-33
+dishes/vegetable_dish/蒜蓉炒菜心/蒜蓉炒菜心_prompt.md
+  s_06bb0c237d51a0::t_ad2d6c38a4c3b6 13-19,25,32,34-35,40-44
+dishes/soup/番茄牛肉蛋花汤/番茄牛肉蛋花汤_prompt.md
+  s_f98b2444444b05::t_5a7ef10ef34f43 1-33
+dishes/meat_dish/小酥肉/小酥肉_prompt.md
+  s_f98b2444444b05::t_2f1aa113094a20 1-33
+dishes/vegetable_dish/炒滑蛋/炒滑蛋_prompt.md
+  s_f98b2444444b05::t_a394103d9ee926 1-32
+dishes/meat_dish/白菜猪肉炖粉条/白菜猪肉炖粉条_prompt.md
+  s_f98b2444444b05::t_9bb5df0de01cbf 1-33
+dishes/meat_dish/水煮牛肉/水煮牛肉_prompt.md
+  s_f98b2444444b05::t_27cf9ace5dfc96 1-28
+dishes/meat_dish/蒜苔炒肉末/蒜苔炒肉末_prompt.md
+  s_f98b2444444b05::t_10b472a9b1b035 1-33
+dishes/meat_dish/芥末罗氏虾/芥末罗氏虾_prompt.md
+  s_f98b2444444b05::t_888af4ab439c33 1-30
+dishes/staple/红芸豆拌饭/红芸豆拌饭_prompt.md
+  s_f98b2444444b05::t_02ba75c40ec9ef 1-33
+dishes/staple/炒凉粉/炒凉粉_prompt.md
+  s_f98b2444444b05::t_e14195dd4913cb 1-33
+.agents/skills/recipe-image-generator/scripts/build-prompt.js
+  s_f98b2444444b05::t_29a01d594f42dd 94
+  s_f98b2444444b05::t_312cb8fa789922 96
+  s_f98b2444444b05::t_4072fe88c9f9ab 115
+.agents/skills/recipe-image-publisher/scripts/status-table.js
+  s_449c3500e352e1::t_00ba4a2701dfa1 97-106,236
+dishes/vegetable_dish/手撕包菜/手撕包菜_prompt.md
+  s_f98b2444444b05::t_6bdbb6d6b2a3e6 1-33
+dishes/meat_dish/麻婆豆腐/麻婆豆腐_prompt.md
+  s_f98b2444444b05::t_34507261eae713 1-33
+dishes/staple/西红柿鸡蛋挂面/西红柿鸡蛋挂面_prompt.md
+  s_f98b2444444b05::t_03723ea48d5827 1-33
+dishes/vegetable_dish/鸡蛋羹/鸡蛋羹_prompt.md
+  s_f98b2444444b05::t_4b326d7042acee 1-33
+dishes/meat_dish/粉蒸肉/粉蒸肉_prompt.md
+  s_f98b2444444b05::t_36d8a478f693f5 1-33
+dishes/dessert/雪花酥/雪花酥_prompt.md
+  s_f98b2444444b05::t_24a38371841542 1-33
+dishes/meat_dish/烤鸡翅/烤鸡翅_prompt.md
+  s_f98b2444444b05::t_db82f873d92262 1-33
+.agents/skills/recipe-image-publisher/scripts/build-xhs-content.js
+  s_d9b6c7ad8f2a80::t_8242eef784fbe8 134-140
+  s_d9b6c7ad8f2a80::t_dd7f1aba8901eb 58,76-80
+  s_d9b6c7ad8f2a80::t_ccd03fa50ca50a 1-57,59-64,70-75,81-133,141-193
+  s_d9b6c7ad8f2a80::t_54d94ab7ec25a6 65-69
+.agents/skills/recipe-image-publisher/SKILL.md
+  s_d9b6c7ad8f2a80::t_8fb8383753168d 58,60-88,90-94,101-103,105-106,111
+  s_449c3500e352e1::t_349bdeade55729 104,107-110,112-113,116-121,158
+dishes/condiment/油酥/油酥_prompt.md
+  s_f98b2444444b05::t_b4a68343acd3f1 1-30
+dishes/drink/酸梅汤（半成品加工）/酸梅汤（半成品加工）_prompt.md
+  s_f98b2444444b05::t_22a08060561832 1-32
+dishes/vegetable_dish/小炒藕丁/小炒藕丁_prompt.md
+  s_f98b2444444b05::t_e8451d76b345a1 1-33
+dishes/dessert/魔芋蛋糕/魔芋蛋糕_prompt.md
+  s_f98b2444444b05::t_ac449b939ee0f5 1-33
+dishes/vegetable_dish/松仁玉米/松仁玉米_prompt.md
+  s_f98b2444444b05::t_d94a954aa40b7b 1-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.8",
+  "base_commit_sha": "de8d4bb942956c3d6d5cf763f406fe2d4ed8ac65",
+  "prompts": {},
+  "sessions": {
+    "s_06bb0c237d51a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f1c43-f3a5-7a71-9208-d7c496eb433e",
+        "model": "gpt-5.5"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_449c3500e352e1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f1be6-b5de-7c51-9937-0e22b9f414b4",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_867f9e83a8fd50": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f20fc-d0da-7a23-b0a6-019cad2a42a1",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_c1acbe54f42c99": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f1e34-80de-7882-a35c-f782b5955fa8",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_d9b6c7ad8f2a80": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f2246-6d0f-7371-a0a3-f22da6aceb9b",
+        "model": "gpt-5.5"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_da9075165cb254": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f1d8d-4a3f-7b63-ba31-046e03d207b0",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_f98b2444444b05": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f1dc3-7f0a-7553-a175-6a3f1eb14440",
+        "model": "gpt-5.5"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    }
+  }
+}
