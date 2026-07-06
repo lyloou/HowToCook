@@ -69,7 +69,7 @@ The script reads the selected recipe Markdown and returns:
 - `body`: real multi-line Xiaohongshu body
 - recipe metadata, including `recipe_md` and `image_path`
 
-The body must be a compact restatement of the recipe's original meaning. It should use only information from:
+The recipe image already carries the main recipe. The body should be a concise supplement for useful details that may not fit in the image. Keep the original meaning, but do not fully restate the recipe or copy long Markdown sentences verbatim. Use only information from:
 
 - the opening recipe description
 - `必备原料和工具`
@@ -79,13 +79,15 @@ The body must be a compact restatement of the recipe's original meaning. It shou
 
 Content requirements:
 
-- Keep the language concise, but preserve the useful recipe details: dish description, difficulty/calories when present, ingredients/tools, amounts, key steps, and important notes.
-- Prefer this body structure: dish name, short description, difficulty/calories, ingredients, amounts, numbered steps, tips, hashtags.
-- Compress long step lists by merging nearby low-risk steps only when needed; do not drop timing, heat level, sequence, or seasoning information.
+- Use your own plain wording: short sentences, clear actions, no filler, no long copied intro paragraphs.
+- Treat the image as the full recipe; the body should focus on extra context, timing, heat, order, texture cues, substitutions, quantity adjustments, and common failure points.
+- Prefer this body structure: dish name line, one-line supplement summary, 2-3 numbered notes, optional difficulty/calorie reference, hashtags.
+- Do not output full ingredient lists, full amount lists, or full step-by-step recipes unless the image is missing essential context.
+- Compress details aggressively; one note should explain one useful thing.
 - Omit repository maintenance text such as Issue/Pull request notes.
 - Avoid claiming personal experience beyond the recipe content.
 - Do not invent ingredients, outcomes, serving sizes, cooking time, flavor claims, or tips not present in the Markdown.
-- Do not publish if the generated body is only a generic sentence or lacks ingredients and steps; inspect the recipe Markdown and rebuild the body first.
+- Do not publish if the generated body is generic, wordy, mostly copied from the Markdown intro, or reads like a full recipe transcript; inspect the recipe Markdown and rebuild the body first.
 
 For a human-readable preview:
 
