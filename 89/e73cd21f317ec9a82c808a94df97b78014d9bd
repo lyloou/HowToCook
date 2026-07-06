@@ -1,0 +1,126 @@
+.agents/skills/recipe-image-publisher/SKILL.md
+  s_d9b6c7ad8f2a80::t_907923889507ce 84
+  s_d9b6c7ad8f2a80::t_be60033c74b8ff 72,83,85-86,90
+  s_d9b6c7ad8f2a80::t_d5abeee3ead83a 82
+dishes/soup/排骨山药玉米汤/排骨山药玉米汤_prompt.md
+  s_2d8077e8048d38::t_d49435163ef61e 1-24
+dishes/aquatic/芥末黄油罗氏虾/芥末黄油罗氏虾_prompt.md
+  s_39d95cc304d40c::t_21e093565e873b 16,26
+dishes/soup/勾芡香菇汤/勾芡香菇汤_prompt.md
+  s_2d8077e8048d38::t_d49435163ef61e 1-24
+dishes/soup/皮蛋瘦肉粥/皮蛋瘦肉粥_prompt.md
+  s_2d8077e8048d38::t_d49435163ef61e 1-24
+dishes/soup/昂刺鱼豆腐汤/昂刺鱼豆腐汤_prompt.md
+  s_2d8077e8048d38::t_d49435163ef61e 1-24
+dishes/drink/金菲士/金菲士_prompt.md
+  s_f98b2444444b05::t_ce7f6d0e16adb1 1-33
+dishes/vegetable_dish/凉拌金针菇/凉拌金针菇_prompt.md
+  s_f98b2444444b05::t_eef29e4bdcca14 1-33
+.agents/skills/recipe-image-publisher/scripts/build-xhs-content.js
+  s_d9b6c7ad8f2a80::t_15572e13443fcd 84-91,166,287-288
+  s_d9b6c7ad8f2a80::t_82b5675dd9d109 126,135-149,178-181,184,190,293
+  s_d9b6c7ad8f2a80::t_3da9fcab87f7fe 152-161,277
+  s_d9b6c7ad8f2a80::t_ed4ca52e381422 52,167-175,278,280,289
+  s_d9b6c7ad8f2a80::t_333578ae752900 112-125,127-134,150-151,162,176-177,182-183,185-189,193-194,196-197,199-200,210-217,292
+  s_d9b6c7ad8f2a80::t_d9e96c5bb7f8c8 163,195,198
+  s_d9b6c7ad8f2a80::t_6a456a2af54a0d 164-165,191-192,201-209
+  s_d9b6c7ad8f2a80::t_83c6309621189e 218,220-230,233-235,237-243,245-246,294,296-299,301-305
+  s_d9b6c7ad8f2a80::t_1d7fd6ad03d8ef 219,232
+  s_d9b6c7ad8f2a80::t_09a594f1f8c660 279,284-285
+  s_d9b6c7ad8f2a80::t_f508c2a7175362 231,236,244
+dishes/semi-finished/半成品意面/半成品意面_prompt.md
+  s_f98b2444444b05::t_9f3503b53c59f1 1-33
+dishes/soup/生汆丸子汤/生汆丸子汤_prompt.md
+  s_2d8077e8048d38::t_d49435163ef61e 1-24
+dishes/soup/陈皮排骨汤/陈皮排骨汤_prompt.md
+  s_2d8077e8048d38::t_d49435163ef61e 1-24
+dishes/soup/菌菇炖乳鸽/菌菇炖乳鸽_prompt.md
+  s_2d8077e8048d38::t_d49435163ef61e 1-24
+dishes/soup/米粥/米粥_prompt.md
+  s_2d8077e8048d38::t_d49435163ef61e 1-24
+recipe-image-publish-status.md
+  s_39d95cc304d40c::t_7f95ad0ef7e79e 116,341
+  s_f98b2444444b05::t_05a242655dcbb4 223
+  s_0204171b4606ec::t_9b9aa9bb3b6bcb 185,235,337
+  s_39d95cc304d40c::t_c5d8a9936ff3c1 23,154
+  s_d199369042c785::t_c63c29a1df03e3 126,345
+  s_f98b2444444b05::t_a3c23a19d53e10 98
+  s_2d8077e8048d38::t_f724770dae35c2 233-234,236,239,241-242,245-247
+  s_d9b6c7ad8f2a80::t_a45a7c2069c74a 136
+  s_1c0342723f641f::t_51a0b09b0df0d5 195,330
+  s_a99883a5b3e8c5::t_6af231adaa6bfa 156,244,359
+dishes/soup/罗宋汤/罗宋汤_prompt.md
+  s_2d8077e8048d38::t_d49435163ef61e 1-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "89e73cd21f317ec9a82c808a94df97b78014d9bd",
+  "prompts": {},
+  "sessions": {
+    "s_0204171b4606ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f2623-b956-76b2-8548-8cdde0f2ac1a",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_1c0342723f641f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f31ba-178d-7762-87fe-9fd9d65448a7",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_2d8077e8048d38": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f36e4-18de-79d2-9cb2-aba6943fa7f0",
+        "model": "gpt-5.5"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_39d95cc304d40c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f30b8-5342-74d3-b599-91349d483419",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_a99883a5b3e8c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f276c-6b9f-7460-b27c-74649ca80b9a",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_d199369042c785": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f36e0-9b13-7941-8655-ec1a0825665d",
+        "model": "gpt-5.4"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_d9b6c7ad8f2a80": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f2246-6d0f-7371-a0a3-f22da6aceb9b",
+        "model": "gpt-5.5"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    },
+    "s_f98b2444444b05": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f1dc3-7f0a-7553-a175-6a3f1eb14440",
+        "model": "gpt-5.5"
+      },
+      "human_author": "lilou <lyloou@qq.com>"
+    }
+  }
+}
