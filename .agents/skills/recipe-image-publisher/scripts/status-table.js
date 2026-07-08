@@ -191,6 +191,7 @@ function commandSelectPublish(args) {
       cell(item, '生成状态') === '生成成功'
       && cell(item, '发布状态') !== '发布成功'
       && cell(item, '生成图路径')
+      && (!args.type || cell(item, '菜谱类型') === args.type)
     )),
     args,
     'random',
