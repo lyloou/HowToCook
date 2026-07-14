@@ -102,13 +102,6 @@ function intro(markdown) {
     ))[0] || '';
 }
 
-function metadata(markdown) {
-  return {
-    difficulty: markdown.match(/^预估烹饪难度[:：]\s*(.+)$/m)?.[1]?.trim() || '',
-    calories: markdown.match(/^预估卡路里[:：]\s*(.+)$/m)?.[1]?.trim() || '',
-  };
-}
-
 function splitSentences(text) {
   return stripMarkdown(text)
     .split(/(?<=[。！？；])/)
@@ -149,16 +142,6 @@ function conciseIntro(markdown, name) {
   );
 }
 
-function rewriteAmount(line) {
-  return line
-    .replace(/。.+$/, '')
-    .replace(/，色拉油、猪油、花生油都可以/g, '')
-    .replace(/，葱白切段备用/g, '')
-    .replace(/，中间切开备用/g, '')
-    .replace(/如果上一步.+$/, '')
-    .trim();
-}
-
 function rewriteStep(step) {
   const rewritten = step
     .replace(/水烧开后，在沸腾状态下快速倒入盛有鸡蛋的碗中。?/g, '沸水快速冲入蛋液碗')
@@ -193,6 +176,7 @@ function rewriteStep(step) {
     .replace(/反复翻炒/g, '翻炒')
     .replace(/即可出锅/g, '出锅')
     .replace(/秒\s+(后|盛出|出锅)/g, '秒$1')
+    .replace(/[。；，]+；/g, '；')
     .replace(/\s+/g, ' ')
     .trim();
   return rewritten.replace(/[。；，]$/, '');
@@ -207,63 +191,6 @@ function rewriteNote(note) {
     .trim();
 }
 
-function compactSteps(steps) {
-  const rewritten = steps.map(rewriteStep);
-  if (rewritten.length <= 6) return rewritten;
-  const prep = rewritten.slice(0, 3).join('；');
-  const cook = rewritten.slice(3);
-  return [`备菜：${prep}`, ...mergeSteps(cook)];
-}
-
-function includeDetail(line) {
-  return /分钟|秒|火|沸|焯|收汁|不要|避免|可根据|调整|替代|代替|撇|没过|粘|浑浊|上色|糖色|炖|口味/.test(line);
-}
-
-function buildSupplementDetails({ amounts, steps, notes }) {
-  const details = [];
-
-  for (const note of notes.map(rewriteNote)) {
-    if (details.length >= 2) break;
-    details.push(note);
-  }
-
-  for (const step of steps) {
-    if (details.length >= 3) break;
-    if (includeDetail(step) && !step.startsWith('备菜：')) details.push(step);
-  }
-
-  for (const amount of amounts) {
-    if (details.length >= 3) break;
-    if (/可根据|调整|建议|减半|口味|接受度|替代|代替/.test(amount)) {
-      details.push(amount);
-    }
-  }
-
-  return [...new Set(details)]
-    .map((item) => trimSentence(item, 64))
-    .slice(0, 3);
-}
-
-function takeByLength(items, maxItems, maxChars) {
-  const selected = [];
-  let length = 0;
-  for (const item of items) {
-    if (selected.length >= maxItems) break;
-    const nextLength = length + item.length;
-    if (selected.length > 0 && nextLength > maxChars) break;
-    selected.push(item);
-    length = nextLength;
-  }
-  return selected;
-}
-
-function mergeSteps(steps) {
-  if (steps.length <= 7) return steps;
-  const head = steps.slice(0, 5);
-  const tail = steps.slice(5);
-  return head.concat(tail.join('；'));
-}
-
 function titleFor(selection) {
   const name = selection.name;
   if (name.length >= 9) return name;
@@ -271,40 +198,100 @@ function titleFor(selection) {
   return `${name}家常做法`;
 }
 
-function buildBody(selection, markdown) {
-  const meta = metadata(markdown);
-  const amounts = takeByLength(
-    listItems(section(markdown, '计算')).map((line) => rewriteAmount(line.replace(/注：.+$/, '').trim())).filter((line) => (
-      line
-      && !line.includes('正好够')
-      && !line.includes('每次制作前需要确定')
-      && !line.endsWith('份量：')
-      && line !== '每份：'
-    )),
-    8,
-    180,
-  );
-  const operationSection = section(markdown, '操作');
-  const rawSteps = orderedItems(operationSection);
-  const steps = compactSteps(takeByLength(rawSteps.length > 0 ? rawSteps : listItems(operationSection), 15, 900));
-  const notes = takeByLength(listItems(section(markdown, '附加内容')), 3, 140);
-
-  const lines = [`${selection.name}｜${selection.type === '汤羹' ? '家常汤' : '家常做法'}`];
+function coreSellingPoint(markdown, selection) {
   const summary = conciseIntro(markdown, selection.name);
-  if (summary) lines.push(`图外补充：${summary}`);
+  const point = summary
+    .replace(new RegExp(`^${selection.name}`), '')
+    .replace(/^是?一道/, '')
+    .replace(/^[，。；、\s]+/, '')
+    .split(/[，。；]/)[0]
+    .trim();
+  if (point) return trimSentence(point, 18).replace(/。$/, '');
+  return selection.type === '汤羹' ? '家常暖汤' : '家常好做';
+}
 
-  const details = buildSupplementDetails({ amounts, steps, notes });
-  if (details.length > 0) {
-    lines.push('注意：');
-    details.forEach((detail, index) => lines.push(`${index + 1}. ${detail}`));
+function ingredientIdeas(markdown) {
+  const toolPattern = /锅|刀|碗|铲|勺|盆|砧板|烤箱|蒸箱|料理机|打蛋器/;
+  const seasoningPattern = /油|盐|糖|醋|酱油|生抽|老抽|蚝油|料酒|胡椒|花椒|香叶|香果|八角|辣椒|葱|姜|蒜|鸡精|味精|淀粉/;
+  const ingredients = [...new Set(listItems(section(markdown, '必备原料和工具'))
+    .filter((item) => !toolPattern.test(item))
+    .map((item) => item.replace(/[，,]\s*/g, '、')))];
+  const main = ingredients.filter((item) => !seasoningPattern.test(item));
+  const seasonings = ingredients.filter((item) => seasoningPattern.test(item));
+  const ideas = main.slice(0, 5);
+  if (ideas.length < 3 && seasonings.length >= 2) {
+    ideas.push(`香料：${seasonings[0]}`, `调味：${seasonings.slice(1).join('、')}`);
+  } else if (seasonings.length > 0 && ideas.length < 6) {
+    ideas.push(`调味：${seasonings.join('、')}`);
+  }
+  return [...new Set(ideas)].slice(0, 6);
+}
+
+function operationItems(text) {
+  const groups = [];
+  let current = null;
+  for (const line of text.split(/\r?\n/)) {
+    const topLevel = line.match(/^\d+[.、]\s*(.+)$/);
+    if (topLevel) {
+      if (current) groups.push(current);
+      current = cleanLine(topLevel[1]);
+      continue;
+    }
+    if (current && /^\s+[-*+]\s*/.test(line)) {
+      const detail = cleanLine(line);
+      if (detail) current += `${/[:：]$/.test(current) ? '' : '；'}${detail}`;
+    }
+  }
+  if (current) groups.push(current);
+  return groups;
+}
+
+function cookingHighlights(markdown) {
+  const operationSection = section(markdown, '操作');
+  const raw = operationItems(operationSection);
+  const steps = (raw.length > 0 ? raw : orderedItems(operationSection)).map(rewriteStep);
+  if (steps.length <= 5) return steps.map((step) => trimSentence(step, 110));
+
+  const groupSize = Math.ceil(steps.length / 5);
+  const highlights = [];
+  for (let index = 0; index < steps.length; index += groupSize) {
+    highlights.push(trimSentence(steps.slice(index, index + groupSize).join('；'), 110));
+  }
+  return highlights.slice(0, 5);
+}
+
+function usefulTip(markdown) {
+  const notes = listItems(section(markdown, '附加内容'));
+  return notes.length > 0 ? rewriteNote(notes[0]) : '';
+}
+
+function hashtags(selection, markdown) {
+  const tags = [`#${selection.name}`, `#${selection.type}`, '#家常菜'];
+  if (/快手|快捷|(?:约|大约|全程|整体).*?(?:[12]?\d|30)\s*分钟/.test(intro(markdown))) {
+    tags.push('#快手菜');
+  }
+  tags.push('#菜谱');
+  return tags.join(' ');
+}
+
+function buildBody(selection, markdown) {
+  const ingredients = ingredientIdeas(markdown);
+  const steps = cookingHighlights(markdown);
+  if (ingredients.length < 3 || ingredients.length > 6 || steps.length < 3 || steps.length > 5) {
+    throw new Error(`Cannot build structured content for ${selection.name}`);
   }
 
-  const metaItems = [];
-  if (meta.difficulty) metaItems.push(`难度 ${meta.difficulty}`);
-  if (meta.calories) metaItems.push(`约 ${meta.calories}`);
-  if (metaItems.length > 0) lines.push(`参考：${metaItems.join('，')}`);
+  const lines = [`${selection.name}｜${coreSellingPoint(markdown, selection)}`];
+  const summary = conciseIntro(markdown, selection.name);
+  if (summary) lines.push('', summary);
+  lines.push('', '食材思路：');
+  ingredients.forEach((item) => lines.push(`- ${item}`));
+  lines.push('', '做法要点：');
+  steps.forEach((step, index) => lines.push(`${index + 1}. ${step}`));
 
-  lines.push(`#${selection.name} #家常菜 #菜谱`);
+  const tip = usefulTip(markdown);
+  if (tip) lines.push('', `小贴士：${tip}`);
+  lines.push('', hashtags(selection, markdown));
   return lines.join('\n');
 }
 

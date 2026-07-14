@@ -53,6 +53,23 @@ function readBody(args) {
   throw new Error('Missing body content: use --body, --body-file, or stdin');
 }
 
+function validateBody(body) {
+  if (!/^食材思路：$/m.test(body) || !/^做法要点：$/m.test(body)) {
+    throw new Error('Body must contain 食材思路 and 做法要点 sections');
+  }
+  if (/^(图外补充|注意|参考)：/m.test(body)) {
+    throw new Error('Body uses the retired Xiaohongshu content structure');
+  }
+  if (!/^[-*] .+$/m.test(body) || !/^1[.、] .+$/m.test(body)) {
+    throw new Error('Body must contain ingredient bullets and numbered cooking highlights');
+  }
+  const ingredientCount = body.match(/^[-*] .+$/gm)?.length || 0;
+  const stepCount = body.match(/^\d+[.、] .+$/gm)?.length || 0;
+  if (ingredientCount < 3 || ingredientCount > 6 || stepCount < 3 || stepCount > 5) {
+    throw new Error('Body must contain 3-6 ingredient ideas and 3-5 cooking highlights');
+  }
+}
+
 function validateImage(imagePath) {
   if (!fs.existsSync(imagePath)) throw new Error(`Image does not exist: ${imagePath}`);
   const stat = fs.statSync(imagePath);
@@ -138,6 +155,7 @@ function main() {
   const statusFile = args['status-file'];
   const body = readBody(args);
 
+  validateBody(body);
   validateImage(imagePath);
 
   const auth = run('sh', ['-lc', 'xhs status --yaml >/dev/null && echo AUTH_OK || echo AUTH_NEEDED']);

@@ -89,6 +89,7 @@ docker run -d -p 5000:5000 aiursoft/howtocookviewer
 - [凉拌黄瓜](dishes/vegetable_dish/凉拌黄瓜/凉拌黄瓜.md)
 - [凉拌金针菇](dishes/vegetable_dish/凉拌金针菇/凉拌金针菇.md)
 - [凉拌木耳](dishes/vegetable_dish/凉拌木耳/凉拌木耳.md)
+- [凉拌土豆丝](dishes/vegetable_dish/凉拌土豆丝/凉拌土豆丝.md)
 - [凉拌莴笋](dishes/vegetable_dish/凉拌莴笋/凉拌莴笋.md)
 - [凉拌油麦菜](dishes/vegetable_dish/凉拌油麦菜/凉拌油麦菜.md)
 - [皮蛋豆腐](dishes/vegetable_dish/皮蛋豆腐/皮蛋豆腐.md)
